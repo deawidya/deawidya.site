@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 650" width="1600" height="650">
+  <defs>
+    <linearGradient id="scenicSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="45%" stop-color="#bae6fd"/>
+      <stop offset="70%" stop-color="#f0f9ff"/>
+    </linearGradient>
+    <linearGradient id="volcanoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="paddyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#84cc16"/>
+      <stop offset="40%" stop-color="#65a30d"/>
+      <stop offset="100%" stop-color="#3f6212"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="1600" height="650" fill="url(#scenicSky)"/>
+  <!-- Fluffy White Tropical Clouds -->
+  <g fill="#ffffff" opacity="0.85">
+    <ellipse cx="250" cy="120" rx="140" ry="40"/>
+    <ellipse cx="320" cy="90" rx="90" ry="45"/>
+    <ellipse cx="1200" cy="110" rx="180" ry="50"/>
+    <ellipse cx="1280" cy="80" rx="100" ry="45"/>
+    <ellipse cx="750" cy="100" rx="110" ry="35"/>
+  </g>
+  <!-- Majestic Indonesian Mountain / Volcano (Gunung Merapi / Ciremai silhouette) -->
+  <path d="M 200 400 Q 750 140 1300 400 Z" fill="url(#volcanoGrad)" opacity="0.6"/>
+  <path d="M 450 400 Q 820 180 1200 400 Z" fill="url(#volcanoGrad)" opacity="0.85"/>
+  <path d="M 680 400 Q 860 210 1050 400 Z" fill="#1e3a8a"/>
+  <!-- Distant Forest Foothills -->
+  <path d="M 0 420 Q 400 350 800 390 T 1600 380 L 1600 440 L 0 440 Z" fill="#15803d"/>
+  <!-- Ballast & Rail Track running horizontally across center -->
+  <rect x="0" y="405" width="1600" height="22" fill="#475569"/>
+  <line x1="0" y1="410" x2="1600" y2="410" stroke="#e2e8f0" stroke-width="3"/>
+  <line x1="0" y1="418" x2="1600" y2="418" stroke="#cbd5e1" stroke-width="3"/>
+  <!-- Long Passenger Train (White & Stainless Steel Argo Bromo) -->
+  <g>
+    <!-- Locomotive -->
+    <path d="M 1250 365 L 1250 412 L 1050 412 L 1050 365 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <path d="M 1250 365 L 1285 390 L 1285 412 L 1250 412 Z" fill="#f8fafc"/>
+    <polygon points="1255,372 1280,390 1255,390" fill="#0284c7"/>
+    <rect x="1050" y="395" width="220" height="8" fill="#1b365d"/>
+    <rect x="1050" y="403" width="220" height="4" fill="#f26522"/>
+    <!-- Car 1 -->
+    <rect x="850" y="370" width="190" height="42" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="850" y="397" width="190" height="7" fill="#1b365d"/>
+    <rect x="850" y="404" width="190" height="3" fill="#f26522"/>
+    <g fill="#0f172a">
+      <rect x="860" y="378" width="20" height="12" rx="2"/>
+      <rect x="890" y="378" width="20" height="12" rx="2"/>
+      <rect x="920" y="378" width="20" height="12" rx="2"/>
+      <rect x="950" y="378" width="20" height="12" rx="2"/>
+      <rect x="980" y="378" width="20" height="12" rx="2"/>
+      <rect x="1010" y="378" width="20" height="12" rx="2"/>
+    </g>
+    <!-- Car 2 -->
+    <rect x="650" y="370" width="190" height="42" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="650" y="397" width="190" height="7" fill="#1b365d"/>
+    <rect x="650" y="404" width="190" height="3" fill="#f26522"/>
+    <g fill="#0f172a">
+      <rect x="660" y="378" width="20" height="12" rx="2"/>
+      <rect x="690" y="378" width="20" height="12" rx="2"/>
+      <rect x="720" y="378" width="20" height="12" rx="2"/>
+      <rect x="750" y="378" width="20" height="12" rx="2"/>
+      <rect x="780" y="378" width="20" height="12" rx="2"/>
+      <rect x="810" y="378" width="20" height="12" rx="2"/>
+    </g>
+    <!-- Car 3 -->
+    <rect x="450" y="370" width="190" height="42" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="450" y="397" width="190" height="7" fill="#1b365d"/>
+    <rect x="450" y="404" width="190" height="3" fill="#f26522"/>
+    <g fill="#0f172a">
+      <rect x="460" y="378" width="20" height="12" rx="2"/>
+      <rect x="490" y="378" width="20" height="12" rx="2"/>
+      <rect x="520" y="378" width="20" height="12" rx="2"/>
+      <rect x="550" y="378" width="20" height="12" rx="2"/>
+      <rect x="580" y="378" width="20" height="12" rx="2"/>
+      <rect x="610" y="378" width="20" height="12" rx="2"/>
+    </g>
+    <!-- Car 4 -->
+    <rect x="250" y="370" width="190" height="42" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="250" y="397" width="190" height="7" fill="#1b365d"/>
+    <rect x="250" y="404" width="190" height="3" fill="#f26522"/>
+  </g>
+  <!-- Vast Vibrant Green Rice Terraces in Foreground -->
+  <path d="M 0 425 L 1600 425 L 1600 650 L 0 650 Z" fill="url(#paddyGrad)"/>
+  <!-- Rice stalks & terrace lines texture -->
+  <g stroke="#a3e635" stroke-width="1.5" opacity="0.6">
+    <line x1="0" y1="460" x2="1600" y2="460"/>
+    <line x1="0" y1="510" x2="1600" y2="510"/>
+    <line x1="0" y1="570" x2="1600" y2="570"/>
+    <line x1="0" y1="620" x2="1600" y2="620"/>
+  </g>
+</svg>

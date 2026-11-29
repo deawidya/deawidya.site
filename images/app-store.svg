@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50" width="160" height="50">
+  <rect width="160" height="50" rx="8" fill="#000000" stroke="#374151" stroke-width="1.5"/>
+  <!-- Apple logo -->
+  <g fill="#ffffff">
+    <path d="M 30 16 C 31 14.5 32 13 31.5 11.5 C 30 11.8 28.5 12.8 28 14.2 C 27.2 15.2 27.5 16.5 28.5 16.8 C 29 16.8 29.5 16.4 30 16 Z"/>
+    <path d="M 34 26 C 34 23 36 21.5 36.2 21.3 C 35 19.5 33.2 19.3 32.5 19.2 C 30.8 19 29.2 20.2 28.3 20.2 C 27.4 20.2 26.1 19.2 24.8 19.2 C 23.1 19.2 21.5 20.2 20.6 21.8 C 18.8 25 20.1 29.7 21.8 32.2 C 22.7 33.4 23.6 34.8 25 34.7 C 26.2 34.6 26.7 33.9 28.2 33.9 C 29.7 33.9 30.1 34.7 31.4 34.7 C 32.8 34.7 33.7 33.4 34.5 32.2 C 35.5 30.8 35.9 29.5 36 29.4 C 35.9 29.3 34 28.5 34 26 Z"/>
+  </g>
+  <text x="50" y="19" font-family="sans-serif" font-size="9" fill="#9ca3af">Download on the</text>
+  <text x="50" y="36" font-family="sans-serif" font-weight="700" font-size="15" fill="#ffffff">App Store</text>
+</svg>

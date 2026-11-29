@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#1e1b4b"/>
+  <!-- Private Cabin Interior -->
+  <rect x="40" y="30" width="320" height="240" rx="12" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+  <!-- Reclining 180 Luxury Seat -->
+  <rect x="70" y="100" width="130" height="140" rx="20" fill="#334155"/>
+  <rect x="90" y="70" width="90" height="60" rx="14" fill="#475569"/>
+  <!-- Gold Trim -->
+  <line x1="70" y1="170" x2="200" y2="170" stroke="#f59e0b" stroke-width="3"/>
+  <!-- Entertainment Screen -->
+  <rect x="230" y="80" width="110" height="80" rx="6" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+  <polygon points="275,110 295,120 275,130" fill="#f26522"/>
+  <text x="245" y="190" font-family="sans-serif" font-weight="700" font-size="12" fill="#fbbf24">Suite Class</text>
+  <text x="245" y="208" font-family="sans-serif" font-size="10" fill="#cbd5e1">Privasi Penuh 180°</text>
+</svg>

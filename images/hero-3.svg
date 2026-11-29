@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 750" width="1600" height="750">
+  <defs>
+    <linearGradient id="techBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a192f"/>
+      <stop offset="60%" stop-color="#102a4e"/>
+      <stop offset="100%" stop-color="#1b365d"/>
+    </linearGradient>
+    <linearGradient id="glowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f26522" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="750" fill="url(#techBg)"/>
+  <!-- Digital Railway Grid & Connected Nodes -->
+  <g stroke="#1e3a5f" stroke-width="1.5" opacity="0.4">
+    <line x1="0" y1="150" x2="1600" y2="150"/>
+    <line x1="0" y1="300" x2="1600" y2="300"/>
+    <line x1="0" y1="450" x2="1600" y2="450"/>
+    <line x1="0" y1="600" x2="1600" y2="600"/>
+    <line x1="200" y1="0" x2="200" y2="750"/>
+    <line x1="500" y1="0" x2="500" y2="750"/>
+    <line x1="800" y1="0" x2="800" y2="750"/>
+    <line x1="1100" y1="0" x2="1100" y2="750"/>
+    <line x1="1400" y1="0" x2="1400" y2="750"/>
+  </g>
+  <!-- Glowing Transit Curves -->
+  <path d="M 0 650 Q 500 500 900 620 T 1600 350" fill="none" stroke="url(#glowLine)" stroke-width="5"/>
+  <path d="M 100 700 Q 600 350 1100 500 T 1600 200" fill="none" stroke="#f26522" stroke-width="3" opacity="0.6"/>
+  <!-- Futuristic Train Silhouette -->
+  <g transform="translate(700, 320)">
+    <path d="M 0 120 L 320 80 Q 420 80 480 110 L 520 130 L 0 130 Z" fill="#ffffff" opacity="0.85"/>
+    <polygon points="460,95 510,120 450,120" fill="#0284c7"/>
+    <line x1="0" y1="130" x2="550" y2="130" stroke="#38bdf8" stroke-width="4"/>
+  </g>
+  <!-- Access App Phone Mockup floating on Left -->
+  <g transform="translate(250, 100)">
+    <!-- Phone Body -->
+    <rect x="0" y="0" width="300" height="560" rx="36" fill="#0f172a" stroke="#334155" stroke-width="6"/>
+    <!-- Phone Screen -->
+    <rect x="15" y="15" width="270" height="530" rx="26" fill="#f8fafc"/>
+    <!-- App Header -->
+    <rect x="15" y="15" width="270" height="90" rx="26" fill="#1b365d"/>
+    <text x="35" y="52" font-family="sans-serif" font-weight="800" font-size="16" fill="#ffffff">Access by KAI</text>
+    <text x="35" y="72" font-family="sans-serif" font-weight="500" font-size="11" fill="#93c5fd">Selamat Jalan, Penumpang</text>
+    <rect x="190" y="40" width="80" height="24" rx="12" fill="#f26522"/>
+    <text x="202" y="56" font-family="sans-serif" font-weight="700" font-size="10" fill="#ffffff">2.450 Pts</text>
+    <!-- E-Ticket Card -->
+    <rect x="30" y="120" width="240" height="190" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="30" y="120" width="240" height="32" rx="14" fill="#0284c7"/>
+    <text x="45" y="141" font-family="sans-serif" font-weight="700" font-size="11" fill="#ffffff">E-Boarding Pass</text>
+    <text x="45" y="175" font-family="sans-serif" font-weight="800" font-size="16" fill="#1e293b">GMR ➔ YK</text>
+    <text x="45" y="195" font-family="sans-serif" font-weight="600" font-size="11" fill="#64748b">Argo Lawu (Eksekutif 2 / 12A)</text>
+    <!-- Barcode simulation -->
+    <g fill="#1e293b">
+      <rect x="45" y="225" width="5" height="45"/>
+      <rect x="55" y="225" width="8" height="45"/>
+      <rect x="68" y="225" width="3" height="45"/>
+      <rect x="76" y="225" width="10" height="45"/>
+      <rect x="92" y="225" width="4" height="45"/>
+      <rect x="102" y="225" width="7" height="45"/>
+      <rect x="114" y="225" width="3" height="45"/>
+      <rect x="122" y="225" width="9" height="45"/>
+      <rect x="136" y="225" width="5" height="45"/>
+      <rect x="146" y="225" width="4" height="45"/>
+      <rect x="155" y="225" width="8" height="45"/>
+      <rect x="168" y="225" width="3" height="45"/>
+      <rect x="176" y="225" width="10" height="45"/>
+      <rect x="192" y="225" width="6" height="45"/>
+      <rect x="204" y="225" width="4" height="45"/>
+      <rect x="214" y="225" width="8" height="45"/>
+      <rect x="228" y="225" width="4" height="45"/>
+      <rect x="238" y="225" width="6" height="45"/>
+    </g>
+    <text x="45" y="295" font-family="monospace" font-size="10" fill="#64748b">BOOKING: KAI-9824X8</text>
+    <!-- Quick App Action Grid -->
+    <g transform="translate(30, 325)">
+      <rect x="0" y="0" width="72" height="60" rx="10" fill="#f1f5f9"/>
+      <text x="14" y="35" font-family="sans-serif" font-size="18">🚆</text>
+      <text x="9" y="52" font-family="sans-serif" font-weight="600" font-size="8.5" fill="#1e293b">Antar Kota</text>
+
+      <rect x="84" y="0" width="72" height="60" rx="10" fill="#f1f5f9"/>
+      <text x="98" y="35" font-family="sans-serif" font-size="18">🚇</text>
+      <text x="95" y="52" font-family="sans-serif" font-weight="600" font-size="8.5" fill="#1e293b">Commuter</text>
+
+      <rect x="168" y="0" width="72" height="60" rx="10" fill="#f1f5f9"/>
+      <text x="182" y="35" font-family="sans-serif" font-size="18">✈️</text>
+      <text x="181" y="52" font-family="sans-serif" font-weight="600" font-size="8.5" fill="#1e293b">Bandara</text>
+
+      <rect x="0" y="70" width="72" height="60" rx="10" fill="#f1f5f9"/>
+      <text x="14" y="105" font-family="sans-serif" font-size="18">🍲</text>
+      <text x="9" y="122" font-family="sans-serif" font-weight="600" font-size="8.5" fill="#1e293b">RailFood</text>
+
+      <rect x="84" y="70" width="72" height="60" rx="10" fill="#f1f5f9"/>
+      <text x="98" y="105" font-family="sans-serif" font-size="18">🔄</text>
+      <text x="89" y="122" font-family="sans-serif" font-weight="600" font-size="8.5" fill="#1e293b">Reschedule</text>
+
+      <rect x="168" y="70" width="72" height="60" rx="10" fill="#f1f5f9"/>
+      <text x="182" y="105" font-family="sans-serif" font-size="18">💎</text>
+      <text x="178" y="122" font-family="sans-serif" font-weight="600" font-size="8.5" fill="#1e293b">RailPoint</text>
+    </g>
+  </g>
+</svg>

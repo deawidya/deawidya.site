@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#be185d"/>
+  <!-- Nursery / Baby Care Room -->
+  <circle cx="150" cy="110" r="35" fill="#fdf2f8"/>
+  <text x="150" y="125" font-family="sans-serif" font-size="34" text-anchor="middle">🍼</text>
+  <rect x="0" y="240" width="300" height="60" fill="#831843" opacity="0.9"/>
+  <text x="150" y="275" font-family="sans-serif" font-weight="700" font-size="13" fill="#ffffff" text-anchor="middle">Ruang Menyusui</text>
+</svg>

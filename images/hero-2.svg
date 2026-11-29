@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 750" width="1600" height="750">
+  <defs>
+    <linearGradient id="suiteBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091428"/>
+      <stop offset="50%" stop-color="#142646"/>
+      <stop offset="100%" stop-color="#0d1b30"/>
+    </linearGradient>
+    <linearGradient id="scenerySky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="70%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="chairLeather" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <!-- Interior Wall -->
+  <rect width="1600" height="750" fill="url(#suiteBg)"/>
+  <!-- Large Panoramic Curved Window -->
+  <g>
+    <!-- Scenery outside window -->
+    <clipPath id="windowClip">
+      <path d="M 220 80 Q 800 30 1380 80 L 1380 500 L 220 500 Z"/>
+    </clipPath>
+    <g clip-path="url(#windowClip)">
+      <rect x="220" y="30" width="1160" height="470" fill="url(#scenerySky)"/>
+      <!-- Sun -->
+      <circle cx="1050" cy="180" r="45" fill="#fef08a" opacity="0.9"/>
+      <!-- Distant Hills -->
+      <path d="M 220 320 Q 500 240 850 310 T 1380 280 L 1380 500 L 220 500 Z" fill="#22c55e" opacity="0.6"/>
+      <path d="M 220 380 Q 600 320 1000 390 T 1380 350 L 1380 500 L 220 500 Z" fill="#15803d"/>
+      <path d="M 220 440 L 1380 440 L 1380 500 L 220 500 Z" fill="#166534"/>
+      <!-- Rice paddies & river reflection -->
+      <path d="M 500 440 L 800 500 L 680 500 L 460 440 Z" fill="#38bdf8" opacity="0.7"/>
+    </g>
+    <!-- Window Frame & Gold Trim -->
+    <path d="M 220 80 Q 800 30 1380 80 L 1380 500 L 220 500 Z" fill="none" stroke="#475569" stroke-width="16"/>
+    <path d="M 220 80 Q 800 30 1380 80 L 1380 500 L 220 500 Z" fill="none" stroke="url(#goldTrim)" stroke-width="3"/>
+    <line x1="800" y1="50" x2="800" y2="500" stroke="#334155" stroke-width="10"/>
+  </g>
+  <!-- Ambient Ceiling Warm Lights -->
+  <g>
+    <ellipse cx="400" cy="40" rx="90" ry="10" fill="#fde68a" opacity="0.5"/>
+    <ellipse cx="800" cy="30" rx="90" ry="10" fill="#fde68a" opacity="0.5"/>
+    <ellipse cx="1200" cy="40" rx="90" ry="10" fill="#fde68a" opacity="0.5"/>
+  </g>
+  <!-- Luxury Executive Chairs (Silhouette / Stylized) -->
+  <g>
+    <!-- Left Suite Seat -->
+    <rect x="300" y="420" width="220" height="260" rx="28" fill="url(#chairLeather)"/>
+    <rect x="330" y="370" width="160" height="140" rx="24" fill="#475569"/>
+    <rect x="350" y="390" width="120" height="30" rx="10" fill="#f26522"/>
+    <text x="375" y="410" font-family="sans-serif" font-weight="700" font-size="12" fill="#ffffff">SUITE</text>
+    <!-- Gold Piping -->
+    <path d="M 300 480 L 520 480" stroke="url(#goldTrim)" stroke-width="2"/>
+    <!-- Foldout table with Cup -->
+    <rect x="525" y="520" width="100" height="15" rx="4" fill="#0f172a"/>
+    <rect x="545" y="495" width="25" height="25" rx="3" fill="#ffffff"/>
+
+    <!-- Right Suite Seat -->
+    <rect x="1080" y="420" width="220" height="260" rx="28" fill="url(#chairLeather)"/>
+    <rect x="1110" y="370" width="160" height="140" rx="24" fill="#475569"/>
+    <rect x="1130" y="390" width="120" height="30" rx="10" fill="#f26522"/>
+    <text x="1155" y="410" font-family="sans-serif" font-weight="700" font-size="12" fill="#ffffff">SUITE</text>
+    <path d="M 1080 480 L 1300 480" stroke="url(#goldTrim)" stroke-width="2"/>
+    <!-- In-flight Touchscreen Display on Backrest -->
+    <rect x="740" y="480" width="120" height="80" rx="8" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+    <rect x="750" y="490" width="100" height="60" rx="4" fill="#0369a1"/>
+    <text x="765" y="525" font-family="sans-serif" font-weight="700" font-size="11" fill="#ffffff">KAI Cinema</text>
+  </g>
+</svg>

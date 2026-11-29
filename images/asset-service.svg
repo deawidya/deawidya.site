@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450">
+  <defs>
+    <linearGradient id="assetBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="450" fill="url(#assetBg)"/>
+  <!-- Commercial Stasion Plaza / Container Cafe "Alterego" -->
+  <rect x="250" y="120" width="700" height="260" rx="12" fill="#ea580c" stroke="#c2410c" stroke-width="4"/>
+  <rect x="280" y="140" width="640" height="120" rx="8" fill="#1e293b"/>
+  <text x="440" y="215" font-family="'Impact', sans-serif" font-weight="900" font-size="64" fill="#ffffff" letter-spacing="4">Alterego</text>
+  <text x="470" y="245" font-family="sans-serif" font-weight="700" font-size="16" fill="#f26522">STATION COFFEE &amp; BISTRO</text>
+  <!-- Glass Window & Cafe Lights -->
+  <rect x="280" y="280" width="280" height="80" rx="4" fill="#fef08a" opacity="0.8"/>
+  <rect x="620" y="280" width="280" height="80" rx="4" fill="#fef08a" opacity="0.8"/>
+  <!-- People having coffee outside -->
+  <circle cx="200" cy="310" r="18" fill="#cbd5e1"/>
+  <rect x="185" y="335" width="30" height="70" fill="#475569"/>
+  <circle cx="1020" cy="310" r="18" fill="#cbd5e1"/>
+  <rect x="1005" y="335" width="30" height="70" fill="#475569"/>
+  <rect width="1200" height="450" fill="black" opacity="0.35"/>
+</svg>
