@@ -298,94 +298,94 @@
 
     </section>
 
-    <!-- 4. CORE SERVICES SECTION: "KEMUDAHAN ANDA DALAM MOBILITAS" (Matching screenshot Section 4) -->
-    <section id="layanan" aria-labelledby="mobilitas-heading" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200">
+    <!-- 4. CORE SERVICES SECTION: "KEMUDAHAN UNTUK SETIAP KEBUTUHAN" (Exact Accordion match of https://www.kai.id) -->
+    <section id="layanan" aria-labelledby="layanan-heading" class="py-14 sm:py-20 bg-white border-b border-slate-200">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="text-center max-w-3xl mx-auto mb-14">
-          <span class="text-xs font-extrabold uppercase tracking-widest text-[#f26522] bg-orange-50 px-3.5 py-1 rounded-full border border-orange-200">
+        <!-- Header: Badge & Title matching https://www.kai.id -->
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
+          <span class="text-[11px] font-semibold uppercase tracking-[0.25em] text-slate-400 block mb-2">
             LAYANAN UTAMA
           </span>
-          <h2 id="mobilitas-heading" class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#1b365d] mt-3">
-            Kemudahan Anda Dalam Mobilitas
+          <h2 id="layanan-heading" class="text-2xl sm:text-3xl md:text-4xl font-bold text-[#1b365d] tracking-tight">
+            Kemudahan Untuk Setiap Kebutuhan
           </h2>
-          <p class="mt-3 text-slate-600 text-base sm:text-lg">
-            Solusi transportasi cerdas terintegrasi untuk kebutuhan penumpang perorangan maupun industri komersial.
-          </p>
         </div>
 
-        <div class="space-y-8">
+        <!-- Accordion Service List (Matching https://www.kai.id) -->
+        <div class="border-t border-slate-200 divide-y divide-slate-200">
           
-          <!-- Pillar 1: Angkutan Penumpang -->
-          <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
-            <div class="relative aspect-[21/9] sm:aspect-[24/9] max-h-[320px] overflow-hidden">
-              <img src="images/pass-service.svg" alt="Layanan Angkutan Penumpang KAI" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-[#0f2544]/95 via-[#0f2544]/50 to-transparent flex items-end p-6 sm:p-8 justify-between">
-                <div class="text-white max-w-2xl">
-                  <h3 class="text-xl sm:text-2xl font-bold mb-2">Angkutan Penumpang</h3>
-                  <p class="text-xs sm:text-sm text-slate-200 leading-relaxed mb-4">
-                    Menghadirkan perjalanan yang selamat, nyaman, dan tepat waktu dengan berbagai pilihan kelas layanan: Luxury, Suite Compartment, Eksekutif, Bisnis, dan Ekonomi Premium.
+          <!-- Item 1: Angkutan Penumpang (Active / Expanded by default) -->
+          <div class="service-accordion-item" data-accordion="layanan-1">
+            <button type="button" class="service-toggle-btn w-full py-4 sm:py-5 flex items-center justify-between text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f26522] cursor-pointer" aria-expanded="true" aria-controls="service-content-1">
+              <span class="text-base sm:text-lg md:text-xl font-bold text-[#1b365d] group-hover:text-[#f26522] transition-colors">
+                Angkutan Penumpang
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#1b365d] group-hover:text-[#f26522] transition-colors shrink-0">
+                <span>Lihat Detail</span>
+                <span class="text-[#f26522] group-hover:translate-x-1 transition-transform font-bold">&rarr;</span>
+              </span>
+            </button>
+            <div id="service-content-1" class="service-content pb-4 sm:pb-5 transition-all duration-300">
+              <div class="relative w-full h-44 sm:h-56 md:h-64 lg:h-72 overflow-hidden bg-slate-900 group">
+                <img src="images/banner-angkutan-penumpang.jpg" alt="Layanan Angkutan Penumpang KAI" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-transparent flex items-center px-6 sm:px-10 lg:px-12">
+                  <p class="text-white text-xs sm:text-sm md:text-base leading-relaxed max-w-sm sm:max-w-md md:max-w-lg font-normal drop-shadow">
+                    Layanan angkutan penumpang KAI menghadirkan pengalaman perjalanan yang aman, nyaman, dan tepat waktu bagi jutaan masyarakat Indonesia setiap tahunnya.
                   </p>
-                  <div class="flex flex-wrap gap-2 text-xs">
-                    <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full font-medium">Kereta Antar Kota</span>
-                    <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full font-medium">KRL Commuter Line</span>
-                    <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full font-medium">Kereta Bandara</span>
-                  </div>
-                </div>
-                <div class="hidden sm:flex w-12 h-12 rounded-full bg-white/20 hover:bg-[#f26522] backdrop-blur-sm text-white items-center justify-center transition-colors shrink-0 ml-4">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
                 </div>
               </div>
             </div>
-          </article>
+          </div>
 
-          <!-- Pillar 2: Angkutan Barang -->
-          <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
-            <div class="relative aspect-[21/9] sm:aspect-[24/9] max-h-[320px] overflow-hidden">
-              <img src="images/cargo-service.svg" alt="Layanan Angkutan Barang KAI Logistik" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-[#0f2544]/95 via-[#0f2544]/50 to-transparent flex items-end p-6 sm:p-8 justify-between">
-                <div class="text-white max-w-2xl">
-                  <h3 class="text-xl sm:text-2xl font-bold mb-2">Angkutan Barang (KAI Logistik)</h3>
-                  <p class="text-xs sm:text-sm text-slate-200 leading-relaxed mb-4">
-                    Solusi angkutan barang logistik massal yang andal, efisien, dan mendukung perekonomian nasional: pengangkutan peti kemas pelabuhan, komoditas semen, BBM, dan kargo ritel.
+          <!-- Item 2: Angkutan Barang -->
+          <div class="service-accordion-item" data-accordion="layanan-2">
+            <button type="button" class="service-toggle-btn w-full py-4 sm:py-5 flex items-center justify-between text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f26522] cursor-pointer" aria-expanded="false" aria-controls="service-content-2">
+              <span class="text-base sm:text-lg md:text-xl font-bold text-[#1b365d] group-hover:text-[#f26522] transition-colors">
+                Angkutan Barang
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#1b365d] group-hover:text-[#f26522] transition-colors shrink-0">
+                <span>Lihat Detail</span>
+                <span class="text-[#f26522] group-hover:translate-x-1 transition-transform font-bold">&rarr;</span>
+              </span>
+            </button>
+            <div id="service-content-2" class="service-content hidden pb-4 sm:pb-5 transition-all duration-300">
+              <div class="relative w-full h-44 sm:h-56 md:h-64 lg:h-72 overflow-hidden bg-slate-900 group">
+                <img src="images/cargo-service.svg" alt="Layanan Angkutan Barang KAI Logistik" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-transparent flex items-center px-6 sm:px-10 lg:px-12">
+                  <p class="text-white text-xs sm:text-sm md:text-base leading-relaxed max-w-sm sm:max-w-md md:max-w-lg font-normal drop-shadow">
+                    Solusi angkutan barang logistik massal yang andal, efisien, dan ramah lingkungan untuk kargo industri, peti kemas pelabuhan, komoditas semen, BBM, serta pengiriman ritel KAI Logistik.
                   </p>
-                  <div class="flex flex-wrap gap-2 text-xs">
-                    <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full font-medium">Kargo Peti Kemas</span>
-                    <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full font-medium">Angkutan Curah Semen &amp; BBM</span>
-                    <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full font-medium">KALOG Express</span>
-                  </div>
-                </div>
-                <div class="hidden sm:flex w-12 h-12 rounded-full bg-white/20 hover:bg-[#f26522] backdrop-blur-sm text-white items-center justify-center transition-colors shrink-0 ml-4">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
                 </div>
               </div>
             </div>
-          </article>
+          </div>
 
-          <!-- Pillar 3: Pengusahaan Aset & Komersial -->
-          <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
-            <div class="relative aspect-[21/9] sm:aspect-[24/9] max-h-[320px] overflow-hidden">
-              <img src="images/asset-service.svg" alt="Pengusahaan Aset Stasiun dan Alterego Bistro KAI" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-500">
-              <div class="absolute inset-0 bg-gradient-to-t from-[#0f2544]/95 via-[#0f2544]/50 to-transparent flex items-end p-6 sm:p-8 justify-between">
-                <div class="text-white max-w-2xl">
-                  <h3 class="text-xl sm:text-2xl font-bold mb-2">Pengusahaan Aset &amp; Komersial</h3>
-                  <p class="text-xs sm:text-sm text-slate-200 leading-relaxed mb-4">
-                    Optimalisasi nilai tambah aset strategis perkeretaapian melalui kemitraan properti, transit mall, sewa ruang komersial, dan media periklanan stasiun modern.
+          <!-- Item 3: Aset & Peluang Komersial -->
+          <div class="service-accordion-item" data-accordion="layanan-3">
+            <button type="button" class="service-toggle-btn w-full py-4 sm:py-5 flex items-center justify-between text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f26522] cursor-pointer" aria-expanded="false" aria-controls="service-content-3">
+              <span class="text-base sm:text-lg md:text-xl font-bold text-[#1b365d] group-hover:text-[#f26522] transition-colors">
+                Aset & Peluang Komersial
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#1b365d] group-hover:text-[#f26522] transition-colors shrink-0">
+                <span>Lihat Detail</span>
+                <span class="text-[#f26522] group-hover:translate-x-1 transition-transform font-bold">&rarr;</span>
+              </span>
+            </button>
+            <div id="service-content-3" class="service-content hidden pb-4 sm:pb-5 transition-all duration-300">
+              <div class="relative w-full h-44 sm:h-56 md:h-64 lg:h-72 overflow-hidden bg-slate-900 group">
+                <img src="images/asset-service.svg" alt="Pengusahaan Aset Stasiun dan Komersial KAI" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-transparent flex items-center px-6 sm:px-10 lg:px-12">
+                  <p class="text-white text-xs sm:text-sm md:text-base leading-relaxed max-w-sm sm:max-w-md md:max-w-lg font-normal drop-shadow">
+                    Optimalisasi nilai tambah aset strategis perkeretaapian melalui kemitraan properti, sewa ruang komersial stasiun, pengembangan kawasan Transit Oriented Development (TOD), dan media periklanan modern.
                   </p>
-                  <div class="flex flex-wrap gap-2 text-xs">
-                    <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full font-medium">Sewa Ruang Komersial</span>
-                    <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full font-medium">TOD &amp; Transit Hub</span>
-                    <span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full font-medium">Media Periklanan Digital</span>
-                  </div>
-                </div>
-                <div class="hidden sm:flex w-12 h-12 rounded-full bg-white/20 hover:bg-[#f26522] backdrop-blur-sm text-white items-center justify-center transition-colors shrink-0 ml-4">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
                 </div>
               </div>
             </div>
-          </article>
+          </div>
 
         </div>
+
       </div>
     </section>
 
@@ -1132,6 +1132,34 @@
             }
           });
         });
+      });
+
+      // 2b. Core Services Accordion Controller (Matching https://www.kai.id)
+      const serviceItems = document.querySelectorAll('.service-accordion-item');
+      serviceItems.forEach(item => {
+        const toggleBtn = item.querySelector('.service-toggle-btn');
+        const content = item.querySelector('.service-content');
+        if (toggleBtn && content) {
+          toggleBtn.addEventListener('click', () => {
+            const isCurrentlyExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+
+            // Close all accordion items
+            serviceItems.forEach(otherItem => {
+              const otherBtn = otherItem.querySelector('.service-toggle-btn');
+              const otherContent = otherItem.querySelector('.service-content');
+              if (otherBtn && otherContent) {
+                otherBtn.setAttribute('aria-expanded', 'false');
+                otherContent.classList.add('hidden');
+              }
+            });
+
+            // If it was closed, open it
+            if (!isCurrentlyExpanded) {
+              toggleBtn.setAttribute('aria-expanded', 'true');
+              content.classList.remove('hidden');
+            }
+          });
+        }
       });
 
       // 3. Back To Top Floating Button
