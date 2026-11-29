@@ -163,12 +163,8 @@
             </a>
           </div>
 
-          <!-- Circular Assistant Logo Button matching screenshot bottom right -->
-          <div class="ml-auto">
-            <a href="#aplikasi-kai" title="Asisten Virtual Access by KAI" aria-label="Buka Asisten Digital KAI" class="w-12 h-12 rounded-full bg-white shadow-2xl flex items-center justify-center hover:scale-110 transition-transform focus:outline-2 focus:outline-[#f26522] border border-slate-200">
-              <span class="font-black text-2xl bg-gradient-to-tr from-purple-600 via-pink-500 to-indigo-600 bg-clip-text text-transparent">A</span>
-            </a>
-          </div>
+          <!-- Space reservation for floating assistant button on wide screens -->
+          <div class="ml-auto w-12 h-12 hidden lg:block pointer-events-none" aria-hidden="true"></div>
 
         </div>
 
@@ -1043,8 +1039,43 @@
     </div>
   </footer>
 
+  <!-- FLOATING ACCESS BY KAI ASSISTANT WIDGET (STAYS FIXED ON SCROLL) -->
+  <div class="fixed bottom-6 right-6 z-50 flex items-center group">
+    <!-- Tooltip label on hover -->
+    <span class="hidden sm:inline-block absolute right-16 bg-[#0f2544] text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none whitespace-nowrap border border-slate-700">
+      Access by KAI
+    </span>
+    <a href="#aplikasi-kai" title="Asisten Virtual Access by KAI" aria-label="Buka Asisten Digital Access by KAI" class="relative w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-white shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 focus:outline-2 focus:outline-[#f26522] border border-slate-200 ring-2 ring-purple-500/20 group">
+      <!-- Ambient Glow effect -->
+      <span class="absolute inset-0 rounded-full bg-gradient-to-tr from-purple-600 via-pink-500 to-indigo-600 opacity-20 blur-sm group-hover:opacity-40 transition-opacity"></span>
+      <!-- Vector Logo of Access by KAI matching user's image -->
+      <svg class="w-7 h-7 sm:w-8 sm:h-8 relative z-10" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="accessGradFixed" x1="15" y1="15" x2="85" y2="85" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#7c3aed"/>
+            <stop offset="45%" stop-color="#c026d3"/>
+            <stop offset="80%" stop-color="#e11d48"/>
+            <stop offset="100%" stop-color="#ea580c"/>
+          </linearGradient>
+          <linearGradient id="swooshGradFixed" x1="10" y1="65" x2="85" y2="35" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="35%" stop-color="#38bdf8"/>
+            <stop offset="100%" stop-color="#0284c7"/>
+          </linearGradient>
+        </defs>
+        <!-- Stylized Italic "A" -->
+        <path d="M43 16 L22 80 L36 80 L42 60 L60 60 L64 80 L79 80 L58 16 Z M46 46 L51 29 L56 46 Z" fill="url(#accessGradFixed)" />
+        <!-- Dynamic Speed Swoosh -->
+        <path d="M15 63 C 35 55, 55 45, 87 32" stroke="url(#swooshGradFixed)" stroke-width="4.5" stroke-linecap="round"/>
+        <!-- Speed dashes / trail -->
+        <line x1="68" y1="41" x2="73" y2="39" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="77" y1="37" x2="83" y2="34.5" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+    </a>
+  </div>
+
   <!-- FLOATING BACK TO TOP BUTTON -->
-  <button id="back-to-top" type="button" aria-label="Kembali ke atas" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-gradient-to-tr from-[#1b365d] to-[#0284c7] hover:from-[#f26522] hover:to-[#ea580c] text-white flex items-center justify-center shadow-2xl transition-all duration-300 focus:outline-2 focus:outline-white border-2 border-white/40 cursor-pointer hover:scale-110">
+  <button id="back-to-top" type="button" aria-label="Kembali ke atas" class="fixed bottom-22 right-6 z-40 w-12 h-12 rounded-full bg-gradient-to-tr from-[#1b365d] to-[#0284c7] hover:from-[#f26522] hover:to-[#ea580c] text-white flex items-center justify-center shadow-2xl transition-all duration-300 focus:outline-2 focus:outline-white border-2 border-white/40 cursor-pointer hover:scale-110 opacity-0 pointer-events-none">
     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
       <path stroke-linecap="round" stroke-linejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
     </svg>
