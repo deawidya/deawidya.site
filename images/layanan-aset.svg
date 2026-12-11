@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="aSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#aSky)"/>
+  <!-- Commercial TOD High Rise Buildings -->
+  <rect x="60" y="100" width="110" height="260" fill="#334155"/>
+  <rect x="200" y="60" width="160" height="300" fill="#1e3a8a"/>
+  <rect x="390" y="120" width="140" height="240" fill="#475569"/>
+  <!-- Glowing Building Windows -->
+  <g fill="#fef08a" opacity="0.8">
+    <rect x="80" y="120" width="15" height="15"/>
+    <rect x="110" y="120" width="15" height="15"/>
+    <rect x="140" y="120" width="15" height="15"/>
+    <rect x="80" y="150" width="15" height="15"/>
+    <rect x="140" y="150" width="15" height="15"/>
+    <rect x="110" y="180" width="15" height="15"/>
+    <rect x="80" y="210" width="15" height="15"/>
+
+    <rect x="230" y="90" width="22" height="20" fill="#38bdf8"/>
+    <rect x="270" y="90" width="22" height="20" fill="#38bdf8"/>
+    <rect x="310" y="90" width="22" height="20" fill="#38bdf8"/>
+    <rect x="230" y="130" width="22" height="20" fill="#38bdf8"/>
+    <rect x="270" y="130" width="22" height="20" fill="#38bdf8"/>
+    <rect x="310" y="130" width="22" height="20" fill="#38bdf8"/>
+    <rect x="230" y="170" width="22" height="20" fill="#38bdf8"/>
+    <rect x="310" y="170" width="22" height="20" fill="#38bdf8"/>
+  </g>
+  <!-- Modern Station Retail Concourse Plaza -->
+  <polygon points="0,320 600,320 600,400 0,400" fill="#0f172a"/>
+  <!-- Pedestrian Skybridge connecting to Train Hub -->
+  <rect x="150" y="260" width="300" height="35" rx="6" fill="#f8fafc" stroke="#f26522" stroke-width="3"/>
+  <text x="210" y="284" font-family="sans-serif" font-weight="800" font-size="13" fill="#1b365d">KAI TRANSIT MALL &amp; HUB</text>
+</svg>

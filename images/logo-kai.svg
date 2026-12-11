@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 90" width="320" height="90">
+  <defs>
+    <linearGradient id="kaiBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b365d"/>
+      <stop offset="100%" stop-color="#0f2544"/>
+    </linearGradient>
+    <linearGradient id="kaiOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f26522"/>
+      <stop offset="100%" stop-color="#d94b0d"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <!-- K -->
+  <g fill="url(#kaiBlue)">
+    <path d="M 24 16 L 38 16 L 38 74 L 24 74 Z" rx="3"/>
+    <path d="M 36 46 L 56 16 L 73 16 L 47 50 L 74 74 L 56 74 Z"/>
+  </g>
+  <!-- A with Orange Speed Track -->
+  <g fill="url(#kaiBlue)">
+    <path d="M 85 74 L 103 16 L 118 16 L 136 74 L 121 74 L 115 54 L 99 54 L 95 74 Z M 102 43 L 112 43 L 107 26 Z"/>
+  </g>
+  <!-- Orange dynamic swoosh through A -->
+  <path d="M 72 58 C 90 48 118 46 138 52 C 144 54 148 57 142 59 C 120 64 92 64 72 58 Z" fill="url(#kaiOrange)" filter="url(#shadow)"/>
+  <!-- I -->
+  <g fill="url(#kaiBlue)">
+    <path d="M 148 16 L 163 16 L 157 74 L 142 74 Z" rx="2"/>
+  </g>
+  <!-- Brand text divider & title -->
+  <line x1="176" y1="20" x2="176" y2="70" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+  <text x="188" y="38" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="16" fill="#1b365d" letter-spacing="0.5">Kereta Api</text>
+  <text x="188" y="55" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="700" font-size="14" fill="#f26522" letter-spacing="0.5">Indonesia</text>
+  <text x="188" y="68" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="500" font-size="9.5" fill="#64748b" letter-spacing="0.8">BUMN UNTUK INDONESIA</text>
+</svg>

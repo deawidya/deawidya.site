@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" role="img" aria-label="Student Profile Portrait Placeholder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b365d"/>
+      <stop offset="55%" stop-color="#162744"/>
+      <stop offset="100%" stop-color="#0f1f3d"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f26522"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="480" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Geometric Glows -->
+  <circle cx="330" cy="80" r="95" fill="#f26522" opacity="0.14"/>
+  <circle cx="65" cy="410" r="110" fill="#38bdf8" opacity="0.10"/>
+
+  <!-- Soft Portrait Frame Ring -->
+  <circle cx="200" cy="215" r="132" fill="#ffffff" opacity="0.06"/>
+  <circle cx="200" cy="215" r="118" fill="#ffffff" opacity="0.08" stroke="#f26522" stroke-opacity="0.45" stroke-width="2"/>
+
+  <!-- Formal Blazer & Collar Silhouette -->
+  <path d="M88 430 C92 342, 138 308, 200 308 C262 308, 308 342, 312 430 Z" fill="#1e293b"/>
+  <path d="M158 312 L200 370 L242 312 Z" fill="url(#shirtGrad)"/>
+  <path d="M172 309 L200 356 L228 309" fill="none" stroke="#f26522" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Neck -->
+  <rect x="180" y="268" width="40" height="46" rx="18" fill="#f5c9a6"/>
+
+  <!-- Hair Back -->
+  <path d="M126 196 C126 122, 274 122, 274 196 L280 286 C265 294, 245 296, 232 288 L232 225 L168 225 L168 288 C155 296, 135 294, 120 286 Z" fill="#1e1b24"/>
+
+  <!-- Head -->
+  <ellipse cx="200" cy="202" rx="58" ry="68" fill="#fad4b4"/>
+
+  <!-- Hair Bangs -->
+  <path d="M140 192 C144 134, 256 134, 260 192 C244 166, 218 158, 194 162 C170 166, 152 178, 140 192 Z" fill="#1e1b24"/>
+
+  <!-- Eyes & Gentle Smile -->
+  <circle cx="178" cy="202" r="4.5" fill="#1e293b"/>
+  <circle cx="222" cy="202" r="4.5" fill="#1e293b"/>
+  <circle cx="179.5" cy="200.5" r="1.4" fill="#ffffff"/>
+  <circle cx="223.5" cy="200.5" r="1.4" fill="#ffffff"/>
+  <path d="M167 190 Q178 184 189 190" fill="none" stroke="#1e1b24" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M211 190 Q222 184 233 190" fill="none" stroke="#1e1b24" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M184 232 Q200 245 216 232" fill="none" stroke="#b45309" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Subtle Cheek Blush -->
+  <ellipse cx="164" cy="220" rx="9" ry="5" fill="#fb7185" opacity="0.25"/>
+  <ellipse cx="236" cy="220" rx="9" ry="5" fill="#fb7185" opacity="0.25"/>
+
+  <!-- Bottom Name Tag Bar -->
+  <rect x="34" y="408" width="332" height="44" rx="14" fill="#0f1f3d" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.16"/>
+  <rect x="46" y="422" width="16" height="16" rx="4" fill="url(#accentGrad)"/>
+  <text x="74" y="435" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Dea Widya • FTI UNAI</text>
+</svg>

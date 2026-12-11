@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#0c4a6e"/>
+  <!-- Wide Curved Panoramic Glass -->
+  <path d="M 50 250 L 50 120 Q 200 40 350 120 L 350 250 Z" fill="#38bdf8" opacity="0.75" stroke="#ffffff" stroke-width="3"/>
+  <!-- Distant green mountain view through glass -->
+  <path d="M 50 200 Q 180 150 260 180 T 350 170 L 350 250 L 50 250 Z" fill="#15803d"/>
+  <circle cx="280" cy="110" r="22" fill="#fef08a" opacity="0.9"/>
+  <!-- Luxury Swivel Seats -->
+  <rect x="100" y="180" width="70" height="90" rx="12" fill="#1e293b"/>
+  <rect x="230" y="180" width="70" height="90" rx="12" fill="#1e293b"/>
+  <text x="145" y="280" font-family="sans-serif" font-weight="700" font-size="12" fill="#ffffff">Kereta Panoramic</text>
+</svg>

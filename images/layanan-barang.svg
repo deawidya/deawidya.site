@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="fSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="60%" stop-color="#fdba74"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#fSky)"/>
+  <!-- Ground & Tracks -->
+  <polygon points="0,310 600,270 600,400 0,400" fill="#334155"/>
+  <line x1="0" y1="310" x2="600" y2="270" stroke="#94a3b8" stroke-width="5"/>
+  <line x1="0" y1="322" x2="600" y2="282" stroke="#64748b" stroke-width="5"/>
+  <!-- Freight Locomotive GE CC 206 Heavy Duty -->
+  <path d="M 380 280 L 580 265 L 590 200 L 530 180 L 380 185 Z" fill="#1b365d"/>
+  <polygon points="530,190 580,205 570,230 525,220" fill="#38bdf8"/>
+  <rect x="420" y="210" width="80" height="30" fill="#f26522"/>
+  <text x="430" y="230" font-family="sans-serif" font-weight="900" font-size="14" fill="#ffffff">KAI LOG</text>
+  <!-- Cargo Flatcar 1 with Blue Container -->
+  <rect x="180" y="200" width="180" height="95" rx="3" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>
+  <!-- Container ribs -->
+  <line x1="200" y1="200" x2="200" y2="295" stroke="#0369a1" stroke-width="3"/>
+  <line x1="230" y1="200" x2="230" y2="295" stroke="#0369a1" stroke-width="3"/>
+  <line x1="260" y1="200" x2="260" y2="295" stroke="#0369a1" stroke-width="3"/>
+  <line x1="290" y1="200" x2="290" y2="295" stroke="#0369a1" stroke-width="3"/>
+  <line x1="320" y1="200" x2="320" y2="295" stroke="#0369a1" stroke-width="3"/>
+  <text x="210" y="255" font-family="sans-serif" font-weight="800" font-size="16" fill="#ffffff" opacity="0.9">KALOG</text>
+
+  <!-- Cargo Flatcar 2 with Orange Container -->
+  <rect x="0" y="215" width="165" height="95" rx="3" fill="#ea580c" stroke="#c2410c" stroke-width="2"/>
+  <line x1="25" y1="215" x2="25" y2="310" stroke="#c2410c" stroke-width="3"/>
+  <line x1="55" y1="215" x2="55" y2="310" stroke="#c2410c" stroke-width="3"/>
+  <line x1="85" y1="215" x2="85" y2="310" stroke="#c2410c" stroke-width="3"/>
+  <line x1="115" y1="215" x2="115" y2="310" stroke="#c2410c" stroke-width="3"/>
+  <!-- Wheels -->
+  <g fill="#0f172a">
+    <circle cx="50" cy="325" r="14"/>
+    <circle cx="110" cy="320" r="14"/>
+    <circle cx="220" cy="310" r="14"/>
+    <circle cx="280" cy="305" r="14"/>
+    <circle cx="430" cy="295" r="14"/>
+    <circle cx="490" cy="290" r="14"/>
+    <circle cx="550" cy="285" r="14"/>
+  </g>
+</svg>

@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biodata Mahasiswa - Portal KAI Project | FTI UNAI</title>
+  <meta name="description" content="Halaman biodata pribadi mahasiswa FTI UNAI lengkap dengan profil, hobi, keahlian, dan refleksi mata kuliah Web Development.">
+  <link rel="icon" type="image/svg+xml" href="images/logo-kai.svg">
+  <!-- Tailwind CSS v4 Browser CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#f8fafc] text-slate-800 antialiased font-sans selection:bg-[#f26522] selection:text-white flex flex-col min-h-screen">
+
+  <!-- TOP UTILITY BAR -->
+  <div class="bg-[#1b2a47] text-white text-xs py-2 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2 sm:gap-3">
+      <div class="flex items-center space-x-2 text-slate-200">
+        <span>Proyek Akhir Pemrograman Web I — Portal PT Kereta Api Indonesia</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1 sm:gap-x-5 text-slate-300 text-xs font-medium">
+        <a href="https://fti.unai.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-orange-300 hover:text-white font-semibold transition-colors focus:outline-none focus:underline">
+          <span>FTI UNAI</span>
+          <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+        <a href="https://unai.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-orange-300 hover:text-white font-semibold transition-colors focus:outline-none focus:underline">
+          <span>UNAI Website</span>
+          <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+        <span class="hidden sm:inline text-white/25">|</span>
+        <a href="contact_us.html" class="hidden sm:inline hover:text-white transition-colors focus:outline-none focus:underline">Hubungi Kami</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN HEADER NAVBAR -->
+  <header class="sticky top-0 z-50 bg-[#162744]/95 backdrop-blur-md border-b border-white/10 text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-2 focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none rounded-lg p-1" aria-label="Beranda PT Kereta Api Indonesia">
+          <img src="images/logo-kai-white.svg" alt="Logo KAI" class="h-10 sm:h-11 w-auto">
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center space-x-1 xl:space-x-2 text-sm font-semibold">
+          <a href="index.html" class="px-3.5 py-2 text-white hover:text-[#f26522] hover:bg-white/5 transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">Home</a>
+          <a href="biodata.html" aria-current="page" class="px-3.5 py-2 text-[#f26522] bg-white/10 rounded-lg transition-colors focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">Biodata</a>
+          <a href="contact_us.html" class="px-3.5 py-2 text-white hover:text-[#f26522] hover:bg-white/5 transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">Contact Us</a>
+          <a href="posts.html" class="px-3.5 py-2 text-white hover:text-[#f26522] hover:bg-white/5 transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">Posts</a>
+          <a href="freepage.html" class="px-3.5 py-2 text-white hover:text-[#f26522] hover:bg-white/5 transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">Free Page</a>
+        </nav>
+
+        <div class="flex items-center space-x-3">
+          <a href="contact_us.html" class="hidden sm:inline-flex items-center gap-1.5 bg-[#f26522] hover:bg-[#d94b0d] text-white text-xs xl:text-sm font-bold px-4 py-2.5 rounded-xl shadow transition-colors focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none">
+            <span>Registrasi</span>
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Buka Menu Navigasi" class="lg:hidden p-2.5 rounded-lg text-white hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none cursor-pointer">
+            <svg id="menu-icon-open" class="w-6 h-6 block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-white/10 bg-[#162744] px-4 pt-3 pb-6 shadow-xl">
+      <nav aria-label="Navigasi Mobile" class="flex flex-col space-y-1">
+        <a href="index.html" class="mobile-link text-white hover:text-[#f26522] hover:bg-white/5 font-semibold px-4 py-2.5 rounded-lg text-base">Home</a>
+        <a href="biodata.html" aria-current="page" class="mobile-link text-[#f26522] bg-white/10 font-bold px-4 py-2.5 rounded-lg text-base">Biodata</a>
+        <a href="contact_us.html" class="mobile-link text-white hover:text-[#f26522] hover:bg-white/5 font-semibold px-4 py-2.5 rounded-lg text-base">Contact Us</a>
+        <a href="posts.html" class="mobile-link text-white hover:text-[#f26522] hover:bg-white/5 font-semibold px-4 py-2.5 rounded-lg text-base">Posts (Fetch API)</a>
+        <a href="freepage.html" class="mobile-link text-white hover:text-[#f26522] hover:bg-white/5 font-semibold px-4 py-2.5 rounded-lg text-base">Free Page (Explore KAI)</a>
+        <hr class="border-white/10 my-2">
+        <div class="flex flex-wrap gap-2 px-4 pt-1">
+          <a href="https://fti.unai.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-[#f26522] text-white text-xs font-semibold px-3 py-2 rounded-lg transition-colors">FTI UNAI ↗</a>
+          <a href="https://unai.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-[#f26522] text-white text-xs font-semibold px-3 py-2 rounded-lg transition-colors">UNAI Website ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-grow">
+
+    <!-- PAGE HERO HEADER -->
+    <section class="relative bg-gradient-to-br from-[#0f1f3d] via-[#162744] to-[#1b365d] text-white py-14 sm:py-20 overflow-hidden">
+      <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#f26522]/15 blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-sky-400/10 blur-3xl pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-300 mb-4">
+          <a href="index.html" class="hover:text-[#f26522] transition-colors">Home</a>
+          <span>/</span>
+          <span class="text-white font-semibold">Biodata</span>
+        </nav>
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.25em] text-[#f26522] mb-2">PROFIL MAHASISWA</span>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+          Tentang Pembuat Proyek
+        </h1>
+        <p class="mt-3 text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
+          Informasi pribadi, minat, keahlian teknis, serta refleksi jujur selama mengikuti perkuliahan Pengembangan Web di Fakultas Teknologi Informasi, Universitas Advent Indonesia.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROFILE CARD & PERSONAL INFORMATION -->
+    <!-- CATATAN: Anda dapat mengganti foto (images/profile-student.svg), Nama, dan NIM di bawah ini dengan data asli Anda -->
+    <section class="py-12 sm:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Left Column: Portrait Photo & Quick Summary -->
+          <div class="lg:col-span-4">
+            <div class="bg-white rounded-3xl shadow-lg border border-slate-200/80 overflow-hidden">
+              <div class="p-5 sm:p-6">
+                <div class="relative aspect-square rounded-2xl overflow-hidden bg-[#162744] border border-slate-200 shadow-inner">
+                  <img src="images/foto.jpeg" alt="Foto Profil Dea Widyaningsih - Mahasiswa FTI UNAI" class="w-full h-full object-cover object-center">
+                  <div class="absolute top-3 right-3 bg-emerald-500 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+                    <span>Mahasiswa Aktif</span>
+                  </div>
+                </div>
+
+                <div class="mt-5 text-center">
+                  <h2 class="text-2xl font-extrabold text-[#1b365d]">Dea Widyaningsih</h2>
+                  <p class="text-sm font-semibold text-[#f26522] mt-1">NIM: 2581009</p>
+                  <p class="text-xs text-slate-500 mt-1">Fakultas Teknologi Informasi (FTI) • UNAI</p>
+                </div>
+
+                <div class="mt-5 pt-5 border-t border-slate-100 flex flex-wrap justify-center gap-2">
+                  <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">Web Development</span>
+                  <span class="px-3 py-1 rounded-full bg-orange-50 text-[#f26522] text-xs font-semibold">Tailwind CSS</span>
+                  <span class="px-3 py-1 rounded-full bg-blue-50 text-[#1b365d] text-xs font-semibold">UI/UX Enthusiast</span>
+                </div>
+
+                <div class="mt-6 grid grid-cols-2 gap-3">
+                  <a href="https://fti.unai.edu" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#1b365d] hover:bg-[#162744] text-white text-xs font-bold transition-colors">
+                    <span>FTI UNAI</span>
+                    <span>↗</span>
+                  </a>
+                  <a href="posts.html" class="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#f26522] hover:bg-[#d94b0d] text-white text-xs font-bold transition-colors">
+                    <span>Post #9</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Personal Details, Hobbies, Skills -->
+          <div class="lg:col-span-8 space-y-8">
+
+            <!-- Personal Information Card -->
+            <div class="bg-white rounded-3xl shadow-sm border border-slate-200/80 p-6 sm:p-8">
+              <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-xl bg-orange-100 text-[#f26522] flex items-center justify-center font-bold text-lg">
+                  👤
+                </div>
+                <div>
+                  <h2 class="text-xl sm:text-2xl font-bold text-[#1b365d]">Informasi Pribadi</h2>
+                  <p class="text-xs text-slate-500">Data identitas mahasiswa dan afiliasi akademik</p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">Nama Lengkap</span>
+                  <span class="text-base font-bold text-slate-900 mt-1 block">Dea Widyaningsih</span>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">Nomor Induk Mahasiswa (NIM)</span>
+                  <span class="text-base font-bold text-slate-900 mt-1 block">2581009</span>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">Fakultas</span>
+                  <span class="text-base font-bold text-slate-900 mt-1 block">Fakultas Teknologi Informasi (FTI)</span>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">Universitas</span>
+                  <a href="https://unai.edu" target="_blank" rel="noopener noreferrer" class="text-base font-bold text-[#1b365d] hover:text-[#f26522] mt-1 inline-flex items-center gap-1 transition-colors">
+                    <span>Universitas Advent Indonesia (UNAI)</span>
+                    <span class="text-xs">↗</span>
+                  </a>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">Program Studi</span>
+                  <span class="text-base font-bold text-slate-900 mt-1 block">Teknik Informatika</span>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">Tema Website Terpilih</span>
+                  <span class="text-base font-bold text-slate-900 mt-1 block">PT Kereta Api Indonesia (kai.id)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hobbies Section -->
+            <div class="bg-white rounded-3xl shadow-sm border border-slate-200/80 p-6 sm:p-8">
+              <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-xl bg-blue-100 text-[#1b365d] flex items-center justify-center font-bold text-lg">
+                  ✨
+                </div>
+                <div>
+                  <h2 class="text-xl sm:text-2xl font-bold text-[#1b365d]">Hobi &amp; Minat</h2>
+                  <p class="text-xs text-slate-500">Aktivitas yang saya nikmati di luar jam perkuliahan</p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="group p-5 rounded-2xl border border-slate-200 hover:border-[#f26522] hover:shadow-md transition-all bg-white">
+                  <span class="text-2xl block mb-2">🎨</span>
+                  <h3 class="font-bold text-slate-900 group-hover:text-[#f26522] transition-colors">Desain UI/UX &amp; Eksplorasi Web</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                    Menganalisis tata letak website modern, tipografi, dan kombinasi warna untuk menciptakan antarmuka yang bersih dan ramah pengguna.
+                  </p>
+                </div>
+                <div class="group p-5 rounded-2xl border border-slate-200 hover:border-[#f26522] hover:shadow-md transition-all bg-white">
+                  <span class="text-2xl block mb-2">🚆</span>
+                  <h3 class="font-bold text-slate-900 group-hover:text-[#f26522] transition-colors">Traveling &amp; Fotografi Perjalanan</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                    Menikmati perjalanan antar kota menggunakan kereta api sambil mengabadikan pemandangan alam, stasiun heritage, dan suasana kota.
+                  </p>
+                </div>
+                <div class="group p-5 rounded-2xl border border-slate-200 hover:border-[#f26522] hover:shadow-md transition-all bg-white">
+                  <span class="text-2xl block mb-2">📚</span>
+                  <h3 class="font-bold text-slate-900 group-hover:text-[#f26522] transition-colors">Membaca Artikel Teknologi</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                    Mengikuti perkembangan front-end modern, aksesibilitas web, dan praktik terbaik pengembangan perangkat lunak.
+                  </p>
+                </div>
+                <div class="group p-5 rounded-2xl border border-slate-200 hover:border-[#f26522] hover:shadow-md transition-all bg-white">
+                  <span class="text-2xl block mb-2">🎧</span>
+                  <h3 class="font-bold text-slate-900 group-hover:text-[#f26522] transition-colors">Musik &amp; Journaling Digital</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                    Mendengarkan musik akustik saat ngoding serta mencatat target belajar mingguan agar tetap fokus dan terorganisir.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="bg-white rounded-3xl shadow-sm border border-slate-200/80 p-6 sm:p-8">
+              <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-lg">
+                  💻
+                </div>
+                <div>
+                  <h2 class="text-xl sm:text-2xl font-bold text-[#1b365d]">Keahlian (Skills)</h2>
+                  <p class="text-xs text-slate-500">Kompetensi teknis dan keterampilan pendukung</p>
+                </div>
+              </div>
+
+              <div class="space-y-5">
+                <div>
+                  <div class="flex justify-between text-sm font-semibold mb-1.5">
+                    <span class="text-slate-800">HTML5 Semantik &amp; Aksesibilitas</span>
+                    <span class="text-[#f26522]">90%</span>
+                  </div>
+                  <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="h-full bg-gradient-to-r from-[#1b365d] to-[#f26522] rounded-full w-[90%]"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-sm font-semibold mb-1.5">
+                    <span class="text-slate-800">Tailwind CSS &amp; Responsive Design</span>
+                    <span class="text-[#f26522]">88%</span>
+                  </div>
+                  <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="h-full bg-gradient-to-r from-[#1b365d] to-[#f26522] rounded-full w-[88%]"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-sm font-semibold mb-1.5">
+                    <span class="text-slate-800">JavaScript (DOM, Validasi Form &amp; Fetch API)</span>
+                    <span class="text-[#f26522]">82%</span>
+                  </div>
+                  <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="h-full bg-gradient-to-r from-[#1b365d] to-[#f26522] rounded-full w-[82%]"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-sm font-semibold mb-1.5">
+                    <span class="text-slate-800">UI/UX Prototyping (Figma) &amp; Git/GitHub</span>
+                    <span class="text-[#f26522]">80%</span>
+                  </div>
+                  <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="h-full bg-gradient-to-r from-[#1b365d] to-[#f26522] rounded-full w-[80%]"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Soft Skill Pills -->
+              <div class="mt-6 pt-5 border-t border-slate-100">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-3">Keahlian Pendukung &amp; Tools</span>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-semibold">VS Code</span>
+                  <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-semibold">Chrome DevTools</span>
+                  <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-semibold">Mobile-First Layout</span>
+                  <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-semibold">Problem Solving</span>
+                  <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-semibold">Team Collaboration</span>
+                  <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-semibold">Time Management</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL & COURSE REFLECTION SECTION -->
+    <section id="testimonial" aria-labelledby="testimonial-heading" class="py-14 sm:py-20 bg-white border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-3xl mb-10">
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#f26522] block mb-2">TESTIMONIAL &amp; REFLEKSI KELAS</span>
+          <h2 id="testimonial-heading" class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1b365d] tracking-tight">
+            Pengalaman &amp; Pembelajaran Selama Kelas Web Development
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-slate-500 leading-relaxed">
+            Refleksi jujur mengenai hal yang paling saya nikmati, tantangan yang saya hadapi, serta perubahan cara pandang saya terhadap dunia pengembangan web.
+          </p>
+        </div>
+
+        <!-- Featured Honest Testimonial Quote Card -->
+        <div class="relative bg-gradient-to-br from-[#162744] via-[#1b365d] to-[#1d275e] rounded-3xl p-8 sm:p-10 lg:p-12 text-white shadow-2xl overflow-hidden mb-8">
+          <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-[#f26522]/20 blur-3xl pointer-events-none"></div>
+          <div class="relative z-10">
+            <svg class="w-10 h-10 text-[#f26522] mb-4 opacity-90" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+            </svg>
+            <blockquote class="text-base sm:text-lg lg:text-xl font-medium leading-relaxed text-slate-100">
+              “Mengikuti kelas Pemrograman Web ini benar-benar mengubah cara saya melihat sebuah website. Sebelumnya, saya hanya melihat halaman web sebagai tampilan visual biasa. Namun saat membangun ulang beranda PT Kereta Api Indonesia dengan Tailwind CSS, merancang validasi formulir menggunakan JavaScript, hingga mengambil data langsung dari API menggunakan Fetch API, saya belajar bahwa setiap detail kecil—mulai dari struktur HTML semantik, konsistensi jarak antar komponen, sampai responsivitas di layar HP—sangat menentukan kenyamanan pengguna.”
+            </blockquote>
+            <div class="mt-6 pt-5 border-t border-white/15 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <div class="font-bold text-white text-base">Dea Widyaningsih</div>
+                <div class="text-xs text-slate-300">Mahasiswa Fakultas Teknologi Informasi (FTI) — Universitas Advent Indonesia</div>
+              </div>
+              <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-orange-300">
+                Web Development Course Reflection
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Structured Honest Reflection Pillars -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-[#f26522] transition-colors">
+            <div class="w-11 h-11 rounded-xl bg-orange-100 text-[#f26522] flex items-center justify-center text-xl mb-4">🌟</div>
+            <h3 class="text-lg font-bold text-[#1b365d] mb-2">Yang Paling Saya Nikmati</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Bekerja dengan Tailwind CSS sangat menyenangkan karena saya bisa menyusun layout kompleks seperti grid kartu fasilitas, akordeon layanan, dan slider cerita penumpang secara cepat tanpa harus berpindah-pindah file CSS yang panjang. Melihat tampilan berubah rapi secara instan di browser selalu memberi rasa puas tersendiri.
+            </p>
+          </article>
+
+          <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-[#f26522] transition-colors">
+            <div class="w-11 h-11 rounded-xl bg-blue-100 text-[#1b365d] flex items-center justify-center text-xl mb-4">🧩</div>
+            <h3 class="text-lg font-bold text-[#1b365d] mb-2">Tantangan Terbesar</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Tantangan terbesar bagi saya adalah menjaga agar tampilan tetap proporsional di semua ukuran layar (mobile, tablet, dan desktop) sekaligus menulis logika validasi JavaScript dan penanganan error Fetch API dengan rapi. Saat debugging, saya belajar pentingnya memeriksa Console dan Network tab di DevTools secara sistematis.
+            </p>
+          </article>
+
+          <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-[#f26522] transition-colors">
+            <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl mb-4">🚀</div>
+            <h3 class="text-lg font-bold text-[#1b365d] mb-2">Perubahan Cara Pandang</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Kini saya melihat web development sebagai perpaduan antara empati desain dan ketelitian rekayasa perangkat lunak. Website yang baik bukan hanya terlihat menarik, tetapi juga mudah dinavigasi, memberi umpan balik yang jelas (loading, sukses, atau error), dan dapat diakses dengan nyaman oleh siapa saja.
+            </p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- OFFICIAL FOOTER -->
+  <footer class="bg-[#0f1f3d] text-slate-300 pt-14 pb-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-slate-800">
+        <div>
+          <a href="index.html" class="inline-block mb-4 focus:outline-2 focus:outline-[#f26522] rounded p-1">
+            <img src="images/logo-kai-white.svg" alt="Logo KAI Putih" class="h-10 w-auto">
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Proyek Website PT Kereta Api Indonesia (Persero) berbasis Tailwind CSS &amp; JavaScript untuk mata kuliah Web Development FTI UNAI.
+          </p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-4">Navigasi Proyek</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="index.html" class="hover:text-[#f26522] transition-colors">Home (Portal KAI)</a></li>
+            <li><a href="biodata.html" class="text-[#f26522] font-semibold">Biodata Mahasiswa</a></li>
+            <li><a href="contact_us.html" class="hover:text-[#f26522] transition-colors">Contact Us (Registrasi)</a></li>
+            <li><a href="posts.html" class="hover:text-[#f26522] transition-colors">Posts (Fetch API)</a></li>
+            <li><a href="freepage.html" class="hover:text-[#f26522] transition-colors">Free Page (Explore KAI)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-4">Tautan Akademik</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="https://fti.unai.edu" target="_blank" rel="noopener noreferrer" class="hover:text-[#f26522] transition-colors">FTI UNAI ↗</a></li>
+            <li><a href="https://unai.edu" target="_blank" rel="noopener noreferrer" class="hover:text-[#f26522] transition-colors">UNAI Website ↗</a></li>
+            <li><a href="https://www.kai.id" target="_blank" rel="noopener noreferrer" class="hover:text-[#f26522] transition-colors">Website Resmi PT KAI ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-4">Kontak KAI 121</h3>
+          <p class="text-sm text-slate-400">Contact Center: <span class="text-white font-semibold">121 / (021) 121</span></p>
+          <p class="text-sm text-slate-400 mt-1">WhatsApp: <span class="text-white font-semibold">0811-1211-1121</span></p>
+          <p class="text-sm text-slate-400 mt-1">Email: <span class="text-white font-semibold">cs@kai.id</span></p>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-3">
+        <p>© 2026 Proyek Web Development FTI UNAI • Tema PT Kereta Api Indonesia (Persero).</p>
+        <div class="flex items-center gap-4">
+          <a href="https://fti.unai.edu" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">FTI UNAI</a>
+          <span>•</span>
+          <a href="https://unai.edu" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">UNAI</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => {
+          const isExpanded = mobileBtn.getAttribute('aria-expanded') === 'true';
+          mobileBtn.setAttribute('aria-expanded', !isExpanded);
+          mobileMenu.classList.toggle('hidden');
+          iconOpen.classList.toggle('hidden');
+          iconClose.classList.toggle('hidden');
+        });
+      }
+    });
+  </script>
+</body>
+</html>

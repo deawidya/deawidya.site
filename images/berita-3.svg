@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="n3Grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#n3Grad)"/>
+  <!-- Eco-friendly Green Train and solar nature -->
+  <circle cx="480" cy="120" r="60" fill="#fef08a" opacity="0.8"/>
+  <!-- Solar panels alongside track -->
+  <polygon points="40,240 180,210 240,260 100,290" fill="#1e3a8a" stroke="#60a5fa" stroke-width="2"/>
+  <polygon points="120,290 260,260 320,310 180,340" fill="#1e3a8a" stroke="#60a5fa" stroke-width="2"/>
+  <!-- Train -->
+  <rect x="250" y="160" width="350" height="90" rx="10" fill="#ffffff"/>
+  <rect x="250" y="210" width="350" height="20" fill="#22c55e"/>
+  <rect x="250" y="230" width="350" height="10" fill="#1b365d"/>
+  <text x="340" y="195" font-family="sans-serif" font-weight="800" font-size="16" fill="#15803d">GREEN RAIL KAI</text>
+  <rect x="40" y="40" width="180" height="34" rx="17" fill="#10b981"/>
+  <text x="60" y="62" font-family="sans-serif" font-weight="700" font-size="12" fill="#ffffff">Keberlanjutan (ESG)</text>
+  <rect x="40" y="320" width="350" height="50" rx="8" fill="#0f172a" opacity="0.85"/>
+  <text x="55" y="350" font-family="sans-serif" font-weight="700" font-size="13" fill="#ffffff">KAI Menuju Transportasi Hijau Rendah Emisi</text>
+</svg>

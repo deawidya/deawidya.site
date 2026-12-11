@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PT Kereta Api Indonesia (Persero) - Profesionalisme dan Kenyamanan dalam Setiap Layanan</title>
+  <meta name="description" content="Situs resmi PT Kereta Api Indonesia (Persero). Menghadirkan profesionalisme dan kenyamanan dalam setiap layanan mobilitas penumpang dan logistik nasional.">
+  <link rel="icon" type="image/svg+xml" href="images/logo-kai.svg">
+  <!-- Tailwind CSS v4 Browser CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-[#f8fafc] text-slate-800 antialiased font-sans selection:bg-[#f26522] selection:text-white flex flex-col min-h-screen">
+
+  <!-- TOP UTILITY BAR (KAI Bar + External Academic Links FTI UNAI & UNAI Website) -->
+  <div class="bg-[#1b2a47] text-white text-xs py-2 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2 sm:gap-3">
+      <div class="flex items-center space-x-2 text-slate-200">
+        <span>Pesan tiket perjalananmu kini lebih mudah di KAI.</span>
+        <a href="#aplikasi-kai" class="font-bold text-white hover:text-[#f26522] underline transition-colors focus:outline-none focus:ring-1 focus:ring-[#f26522]">Pesan Sekarang!</a>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1 sm:gap-x-5 text-slate-300 text-xs font-medium">
+        <a href="https://fti.unai.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-orange-300 hover:text-white font-semibold transition-colors focus:outline-none focus:underline">
+          <span>FTI UNAI</span>
+          <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+        <a href="https://unai.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-orange-300 hover:text-white font-semibold transition-colors focus:outline-none focus:underline">
+          <span>UNAI Website</span>
+          <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+        <span class="hidden sm:inline text-white/25">|</span>
+        <a href="#layanan" class="hidden md:inline hover:text-white transition-colors focus:outline-none focus:underline">Layanan</a>
+        <a href="contact_us.html" class="hidden sm:inline hover:text-white transition-colors focus:outline-none focus:underline">Hubungi Kami</a>
+        <div class="flex items-center space-x-1 font-semibold text-slate-400">
+          <span class="text-white font-bold cursor-default">ID</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN HEADER NAVBAR (Deep Navy Transparent Theme) -->
+  <header class="sticky top-0 z-50 bg-[#162744]/95 backdrop-blur-md border-b border-white/10 text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo KAI White -->
+        <a href="index.html" class="flex items-center gap-2 focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none rounded-lg p-1" aria-label="Beranda PT Kereta Api Indonesia">
+          <img src="images/logo-kai-white.svg" alt="Logo KAI" class="h-10 sm:h-11 w-auto">
+        </a>
+
+        <!-- Desktop Navigation: All Project Pages + KAI Sections Dropdown -->
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center space-x-1 xl:space-x-2 text-sm font-semibold">
+          <a href="index.html" aria-current="page" class="px-3.5 py-2 text-[#f26522] bg-white/10 rounded-lg transition-colors focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">
+            Home
+          </a>
+
+          <!-- Dropdown for KAI Homepage Sections -->
+          <div class="relative group">
+            <button type="button" class="flex items-center gap-1.5 px-3 py-2 text-white hover:text-[#f26522] transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none cursor-pointer">
+              <span>Portal KAI</span>
+              <svg class="w-3.5 h-3.5 opacity-75 group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="absolute left-0 top-full pt-2 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 z-50">
+              <div class="bg-[#162744] border border-white/15 rounded-xl shadow-2xl py-2 text-sm">
+                <a href="#tentang" class="block px-4 py-2 text-slate-200 hover:text-white hover:bg-white/10">Tentang Kami</a>
+                <a href="#layanan" class="block px-4 py-2 text-slate-200 hover:text-white hover:bg-white/10">Produk &amp; Layanan</a>
+                <a href="#fasilitas" class="block px-4 py-2 text-slate-200 hover:text-white hover:bg-white/10">Fasilitas Stasiun</a>
+                <a href="#cerita-perjalanan" class="block px-4 py-2 text-slate-200 hover:text-white hover:bg-white/10">Cerita Perjalanan</a>
+                <a href="#anak-perusahaan" class="block px-4 py-2 text-slate-200 hover:text-white hover:bg-white/10">Anak Perusahaan</a>
+                <a href="#kinerja" class="block px-4 py-2 text-slate-200 hover:text-white hover:bg-white/10">Kinerja Perusahaan</a>
+                <a href="#publikasi" class="block px-4 py-2 text-slate-200 hover:text-white hover:bg-white/10">Publikasi Terbaru</a>
+                <a href="#informasi" class="block px-4 py-2 text-slate-200 hover:text-white hover:bg-white/10">Informasi Publik</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="biodata.html" class="px-3.5 py-2 text-white hover:text-[#f26522] hover:bg-white/5 transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">
+            Biodata
+          </a>
+          <a href="contact_us.html" class="px-3.5 py-2 text-white hover:text-[#f26522] hover:bg-white/5 transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">
+            Contact Us
+          </a>
+          <a href="posts.html" class="px-3.5 py-2 text-white hover:text-[#f26522] hover:bg-white/5 transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">
+            Posts
+          </a>
+          <a href="freepage.html" class="px-3.5 py-2 text-white hover:text-[#f26522] hover:bg-white/5 transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">
+            Free Page
+          </a>
+        </nav>
+
+        <!-- Right Side: Quick CTA & Mobile Hamburger -->
+        <div class="flex items-center space-x-3">
+          <a href="contact_us.html" class="hidden sm:inline-flex items-center gap-1.5 bg-[#f26522] hover:bg-[#d94b0d] text-white text-xs xl:text-sm font-bold px-4 py-2.5 rounded-xl shadow transition-colors focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none">
+            <span>Registrasi</span>
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </a>
+          
+          <!-- Mobile Hamburger Button -->
+          <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Buka Menu Navigasi" class="lg:hidden p-2.5 rounded-lg text-white hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none cursor-pointer">
+            <svg id="menu-icon-open" class="w-6 h-6 block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-white/10 bg-[#162744] px-4 pt-3 pb-6 shadow-xl">
+      <nav aria-label="Navigasi Mobile" class="flex flex-col space-y-1">
+        <span class="px-4 pt-1 pb-1 text-[11px] font-bold uppercase tracking-widest text-slate-400">Halaman Proyek</span>
+        <a href="index.html" aria-current="page" class="mobile-link text-[#f26522] bg-white/10 font-bold px-4 py-2.5 rounded-lg text-base">Home</a>
+        <a href="biodata.html" class="mobile-link text-white hover:text-[#f26522] hover:bg-white/5 font-semibold px-4 py-2.5 rounded-lg text-base">Biodata</a>
+        <a href="contact_us.html" class="mobile-link text-white hover:text-[#f26522] hover:bg-white/5 font-semibold px-4 py-2.5 rounded-lg text-base">Contact Us</a>
+        <a href="posts.html" class="mobile-link text-white hover:text-[#f26522] hover:bg-white/5 font-semibold px-4 py-2.5 rounded-lg text-base">Posts (Fetch API)</a>
+        <a href="freepage.html" class="mobile-link text-white hover:text-[#f26522] hover:bg-white/5 font-semibold px-4 py-2.5 rounded-lg text-base">Free Page (Explore KAI)</a>
+
+        <hr class="border-white/10 my-2">
+        <span class="px-4 pt-1 pb-1 text-[11px] font-bold uppercase tracking-widest text-slate-400">Bagian Beranda KAI</span>
+        <div class="grid grid-cols-2 gap-1 px-2">
+          <a href="#tentang" class="mobile-link text-slate-300 hover:text-white hover:bg-white/5 px-2 py-2 rounded-lg text-sm">Tentang Kami</a>
+          <a href="#layanan" class="mobile-link text-slate-300 hover:text-white hover:bg-white/5 px-2 py-2 rounded-lg text-sm">Layanan Utama</a>
+          <a href="#fasilitas" class="mobile-link text-slate-300 hover:text-white hover:bg-white/5 px-2 py-2 rounded-lg text-sm">Fasilitas</a>
+          <a href="#publikasi" class="mobile-link text-slate-300 hover:text-white hover:bg-white/5 px-2 py-2 rounded-lg text-sm">Publikasi</a>
+        </div>
+
+        <hr class="border-white/10 my-2">
+        <span class="px-4 pt-1 pb-1 text-[11px] font-bold uppercase tracking-widest text-slate-400">Tautan Akademik</span>
+        <div class="flex flex-wrap gap-2 px-4 pt-1">
+          <a href="https://fti.unai.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-[#f26522] text-white text-xs font-semibold px-3 py-2 rounded-lg transition-colors">FTI UNAI ↗</a>
+          <a href="https://unai.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-[#f26522] text-white text-xs font-semibold px-3 py-2 rounded-lg transition-colors">UNAI Website ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="flex-grow">
+
+    <!-- 1. HERO SECTION: "PROFESIONALISME DAN KENYAMANAN DALAM SETIAP LAYANAN" (Exact match of user uploaded screenshot) -->
+    <section id="beranda" aria-label="Banner Utama KAI" class="relative bg-[#0d1e34] overflow-hidden min-h-[440px] sm:min-h-[500px] lg:min-h-[560px] xl:min-h-[620px] flex items-center">
+      
+      <!-- High Resolution Hero Image matching user upload -->
+      <img src="images/hero-banner.jpg" alt="Profesionalisme dan Kenyamanan dalam Setiap Layanan - Kereta Api Indonesia" class="absolute inset-0 w-full h-full object-cover object-center">
+      
+      <!-- Soft gradient overlay on mobile for readable text -->
+      <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent lg:bg-transparent pointer-events-none"></div>
+
+      <!-- Semantic HTML Container over the Banner -->
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-12 sm:py-16 flex flex-col justify-between min-h-[440px] sm:min-h-[500px] lg:min-h-[560px] xl:min-h-[620px]">
+        
+        <!-- Heading Content (Visible and responsive on mobile, invisible on wide screens to preserve exact high-res desktop typography from screenshot) -->
+        <div class="max-w-2xl text-white pt-4">
+          <div class="block lg:sr-only">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight drop-shadow-md">
+              Profesionalisme dan<br>Kenyamanan dalam<br>Setiap Layanan
+            </h1>
+            <p class="mt-3 text-sm sm:text-base text-slate-100 leading-relaxed font-normal drop-shadow">
+              KAI menggabungkan pengalaman, inovasi, dan kepedulian untuk memastikan setiap perjalanan terlaksana dengan lancar.
+            </p>
+            <div class="mt-6">
+              <a href="#tentang" class="inline-flex items-center gap-2 bg-[#f26522] hover:bg-[#d94b0d] text-white px-5 py-2.5 rounded-xl font-bold text-sm shadow-lg transition-all focus:outline-2 focus:outline-white">
+                <span>Lebih Lanjut Tentang Kami</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
+            </div>
+          </div>
+          <!-- Desktop semantic fallback for screen readers & SEO -->
+          <h1 class="hidden lg:block sr-only">
+            Profesionalisme dan Kenyamanan dalam Setiap Layanan
+          </h1>
+        </div>
+
+        <!-- Desktop Clickable hotspot & Bottom Controls matching screenshot -->
+        <div class="mt-auto flex items-end justify-between w-full pb-2">
+          
+          <div class="hidden lg:flex flex-col space-y-4">
+            <!-- Clickable hotspot over "Lebih Lanjut Tentang Kami ->" -->
+            <a href="#tentang" class="inline-flex items-center gap-2 text-white font-bold text-base hover:text-[#f26522] transition-colors focus:outline-2 focus:outline-white py-1 px-2 rounded -ml-2" aria-label="Pelajari Lebih Lanjut Tentang KAI">
+              <span class="sr-only">Lebih Lanjut Tentang Kami</span>
+            </a>
+
+            <!-- Mouse Scroll Pill matching screenshot bottom left -->
+            <a href="#tentang" class="inline-flex items-center gap-2.5 text-white/90 text-xs font-semibold hover:text-white transition-colors focus:outline-none">
+              <span class="w-5 h-8 rounded-full border-2 border-white/70 flex items-start justify-center p-1">
+                <span class="w-1 h-2 bg-white rounded-full animate-bounce"></span>
+              </span>
+              <span>Mulai Perjalanan Anda Bersama KAI</span>
+            </a>
+          </div>
+
+          <!-- Space reservation for floating assistant button on wide screens -->
+          <div class="ml-auto w-12 h-12 hidden lg:block pointer-events-none" aria-hidden="true"></div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- 2. TENTANG KAMI SECTION (Exact match of user uploaded screenshot) -->
+    <section id="tentang" aria-labelledby="tentang-heading" class="py-14 sm:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12">
+          
+          <!-- Left Column: Category Label -->
+          <div class="lg:col-span-3">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-400 block pt-1">
+              TENTANG KAMI
+            </span>
+          </div>
+
+          <!-- Right Column: Headline, Narrative, CTA Links, Divider & 3 Key Metrics -->
+          <div class="lg:col-span-9">
+            
+            <!-- Headline -->
+            <h2 id="tentang-heading" class="text-2xl sm:text-3xl lg:text-[32px] font-medium text-slate-900 leading-[1.3] tracking-tight">
+              Lebih dari 80 tahun hadir untuk Indonesia: PT KAI mengantar konsumen menuju kenyamanan, keandalan, dan makna di setiap perjalanan.
+            </h2>
+            
+            <!-- Subtitle -->
+            <p class="mt-4 sm:mt-5 text-sm sm:text-base text-slate-500 leading-relaxed max-w-3xl">
+              Dari generasi ke generasi, KAI terus menghubungkan kota, menciptakan cerita dan membangun kenangan serta harapan bagi setiap pelanggan.
+            </p>
+
+            <!-- Links: Anak Perusahaan & Sekilas KAI -->
+            <div class="mt-6 sm:mt-8 flex flex-wrap items-center gap-6 sm:gap-10">
+              <a href="#anak-perusahaan" class="group inline-flex items-center gap-2 font-bold text-sm sm:text-base text-[#1b2a47] hover:text-[#f26522] transition-colors focus-visible:outline-2 focus-visible:outline-[#f26522] rounded">
+                <span>Anak Perusahaan</span>
+                <span class="text-[#f26522] group-hover:translate-x-1 transition-transform">&rarr;</span>
+              </a>
+              <a href="#tentang" class="group inline-flex items-center gap-2 font-bold text-sm sm:text-base text-[#1b2a47] hover:text-[#f26522] transition-colors focus-visible:outline-2 focus-visible:outline-[#f26522] rounded">
+                <span>Sekilas KAI</span>
+                <span class="text-[#f26522] group-hover:translate-x-1 transition-transform">&rarr;</span>
+              </a>
+            </div>
+
+            <!-- Subtle Horizontal Divider -->
+            <hr class="border-t border-slate-200 my-8 sm:my-10">
+
+            <!-- 3 Main Corporate Metrics (Triwulan III 2026) -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 sm:gap-10">
+              <div>
+                <div class="text-4xl sm:text-5xl font-bold text-slate-900 tracking-tight">&gt;394Juta</div>
+                <p class="text-xs sm:text-sm text-slate-500 mt-2.5 leading-relaxed">
+                  Jumlah Penumpang update Triwulan III 2026
+                </p>
+              </div>
+              <div>
+                <div class="text-4xl sm:text-5xl font-bold text-slate-900 tracking-tight">&gt;7Ribu</div>
+                <p class="text-xs sm:text-sm text-slate-500 mt-2.5 leading-relaxed">
+                  Panjang Jalur Rel (km&#39;sp) update TW III 2026
+                </p>
+              </div>
+              <div>
+                <div class="text-4xl sm:text-5xl font-bold text-slate-900 tracking-tight">&gt;600</div>
+                <p class="text-xs sm:text-sm text-slate-500 mt-2.5 leading-relaxed">
+                  Jumlah Stasiun update TW III 2026
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. PANORAMIC SCENIC VIDEO BANNER (Matching user uploaded screenshot with YouTube Video player) -->
+    <section aria-label="Video Profil Perjalanan KAI" class="relative overflow-hidden bg-slate-950 aspect-[16/7] min-h-[300px] sm:min-h-[420px] max-h-[580px] w-full flex items-center justify-center">
+      
+      <!-- Video Player Container (Hidden until clicked) -->
+      <div id="video-embed-container" class="hidden absolute inset-0 w-full h-full bg-black z-20">
+        <iframe 
+          id="youtube-player"
+          class="w-full h-full"
+          src=""
+          title="Video Profil PT Kereta Api Indonesia (Persero)"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+        <!-- Close/Reset Video Button -->
+        <button 
+          id="close-video-btn" 
+          type="button" 
+          aria-label="Tutup Pemutar Video"
+          class="absolute top-4 right-4 z-30 bg-black/70 hover:bg-black/90 text-white rounded-full p-2.5 backdrop-blur-md transition-all focus:outline-none focus:ring-2 focus:ring-[#f26522] cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Thumbnail & Play Button Trigger -->
+      <div id="video-thumbnail-container" class="relative w-full h-full group cursor-pointer">
+        <img 
+          src="images/video-thumbnail.jpg" 
+          alt="Kereta Api KAI melintasi persawahan hijau berlatar pegunungan - Putar Video Profil" 
+          class="w-full h-full object-cover object-center group-hover:scale-[1.01] transition-transform duration-500">
+        
+        <!-- Subtle gradient overlay on hover -->
+        <div class="absolute inset-0 bg-black/10 group-hover:bg-black/25 transition-colors duration-300"></div>
+
+        <!-- Accessible Interactive Hotspot / Button over the 'Putar Video' pill -->
+        <button 
+          id="play-video-btn"
+          type="button"
+          aria-label="Putar Video Profil KAI di YouTube"
+          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full bg-black/40 hover:bg-black/60 text-white border border-white/60 backdrop-blur-sm shadow-xl text-sm sm:text-base font-semibold group-hover:scale-105 group-hover:border-white transition-all focus:outline-none focus:ring-2 focus:ring-[#f26522] focus:ring-offset-2 cursor-pointer">
+          <svg class="w-4 h-4 fill-current text-white animate-pulse" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          <span>Putar Video</span>
+        </button>
+
+        <!-- No-JS Fallback Anchor Link -->
+        <a 
+          href="https://youtu.be/3eo2xbqUmDY?si=MaK97Kb_lyRkSQoT" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          class="sr-only focus:not-sr-only focus:absolute focus:bottom-4 focus:left-4 z-20 bg-white text-slate-900 px-4 py-2 rounded-lg font-bold">
+          Buka Video di YouTube (Tab Baru)
+        </a>
+      </div>
+
+    </section>
+
+    <!-- 4. CORE SERVICES SECTION: "KEMUDAHAN UNTUK SETIAP KEBUTUHAN" (Exact Accordion match of https://www.kai.id) -->
+    <section id="layanan" aria-labelledby="layanan-heading" class="py-14 sm:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header: Badge & Title matching https://www.kai.id -->
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
+          <span class="text-[11px] font-semibold uppercase tracking-[0.25em] text-slate-400 block mb-2">
+            LAYANAN UTAMA
+          </span>
+          <h2 id="layanan-heading" class="text-2xl sm:text-3xl md:text-4xl font-bold text-[#1b365d] tracking-tight">
+            Kemudahan Untuk Setiap Kebutuhan
+          </h2>
+        </div>
+
+        <!-- Accordion Service List (Matching https://www.kai.id) -->
+        <div class="border-t border-slate-200 divide-y divide-slate-200">
+          
+          <!-- Item 1: Angkutan Penumpang (Active / Expanded by default) -->
+          <div class="service-accordion-item" data-accordion="layanan-1">
+            <button type="button" class="service-toggle-btn w-full py-4 sm:py-5 flex items-center justify-between text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f26522] cursor-pointer" aria-expanded="true" aria-controls="service-content-1">
+              <span class="text-base sm:text-lg md:text-xl font-bold text-[#1b365d] group-hover:text-[#f26522] transition-colors">
+                Angkutan Penumpang
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#1b365d] group-hover:text-[#f26522] transition-colors shrink-0">
+                <span>Lihat Detail</span>
+                <span class="text-[#f26522] group-hover:translate-x-1 transition-transform font-bold">&rarr;</span>
+              </span>
+            </button>
+            <div id="service-content-1" class="service-content pb-4 sm:pb-5 transition-all duration-300">
+              <div class="relative w-full h-44 sm:h-56 md:h-64 lg:h-72 overflow-hidden bg-slate-900 group">
+                <img src="images/banner-angkutan-penumpang.jpg" alt="Layanan Angkutan Penumpang KAI" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-transparent flex items-center px-6 sm:px-10 lg:px-12">
+                  <p class="text-white text-xs sm:text-sm md:text-base leading-relaxed max-w-sm sm:max-w-md md:max-w-lg font-normal drop-shadow">
+                    Layanan angkutan penumpang KAI menghadirkan pengalaman perjalanan yang aman, nyaman, dan tepat waktu bagi jutaan masyarakat Indonesia setiap tahunnya.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Angkutan Barang -->
+          <div class="service-accordion-item" data-accordion="layanan-2">
+            <button type="button" class="service-toggle-btn w-full py-4 sm:py-5 flex items-center justify-between text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f26522] cursor-pointer" aria-expanded="false" aria-controls="service-content-2">
+              <span class="text-base sm:text-lg md:text-xl font-bold text-[#1b365d] group-hover:text-[#f26522] transition-colors">
+                Angkutan Barang
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#1b365d] group-hover:text-[#f26522] transition-colors shrink-0">
+                <span>Lihat Detail</span>
+                <span class="text-[#f26522] group-hover:translate-x-1 transition-transform font-bold">&rarr;</span>
+              </span>
+            </button>
+            <div id="service-content-2" class="service-content hidden pb-4 sm:pb-5 transition-all duration-300">
+              <div class="relative w-full h-44 sm:h-56 md:h-64 lg:h-72 overflow-hidden bg-slate-900 group">
+                <img src="images/cargo-service.svg" alt="Layanan Angkutan Barang KAI Logistik" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-transparent flex items-center px-6 sm:px-10 lg:px-12">
+                  <p class="text-white text-xs sm:text-sm md:text-base leading-relaxed max-w-sm sm:max-w-md md:max-w-lg font-normal drop-shadow">
+                    Solusi angkutan barang logistik massal yang andal, efisien, dan ramah lingkungan untuk kargo industri, peti kemas pelabuhan, komoditas semen, BBM, serta pengiriman ritel KAI Logistik.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: Aset & Peluang Komersial -->
+          <div class="service-accordion-item" data-accordion="layanan-3">
+            <button type="button" class="service-toggle-btn w-full py-4 sm:py-5 flex items-center justify-between text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#f26522] cursor-pointer" aria-expanded="false" aria-controls="service-content-3">
+              <span class="text-base sm:text-lg md:text-xl font-bold text-[#1b365d] group-hover:text-[#f26522] transition-colors">
+                Aset & Peluang Komersial
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#1b365d] group-hover:text-[#f26522] transition-colors shrink-0">
+                <span>Lihat Detail</span>
+                <span class="text-[#f26522] group-hover:translate-x-1 transition-transform font-bold">&rarr;</span>
+              </span>
+            </button>
+            <div id="service-content-3" class="service-content hidden pb-4 sm:pb-5 transition-all duration-300">
+              <div class="relative w-full h-44 sm:h-56 md:h-64 lg:h-72 overflow-hidden bg-slate-900 group">
+                <img src="images/asset-service.svg" alt="Pengusahaan Aset Stasiun dan Komersial KAI" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-transparent flex items-center px-6 sm:px-10 lg:px-12">
+                  <p class="text-white text-xs sm:text-sm md:text-base leading-relaxed max-w-sm sm:max-w-md md:max-w-lg font-normal drop-shadow">
+                    Optimalisasi nilai tambah aset strategis perkeretaapian melalui kemitraan properti, sewa ruang komersial stasiun, pengembangan kawasan Transit Oriented Development (TOD), dan media periklanan modern.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. FASILITAS: UNTUK PENGALAMAN PERJALANAN YANG LEBIH BAIK (Exact match of user uploaded screenshot) -->
+    <section id="fasilitas" aria-labelledby="amenities-heading" class="py-14 sm:py-20 bg-white border-b border-slate-200 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header: Tag, Title, Link -->
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
+          <span class="text-xs font-semibold uppercase tracking-[0.25em] text-slate-400 block mb-2">
+            FASILITAS
+          </span>
+          <h2 id="amenities-heading" class="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight">
+            Untuk Pengalaman Perjalanan yang Lebih Baik
+          </h2>
+          <div class="mt-3">
+            <a href="#layanan" class="group inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#1b365d] hover:text-[#f26522] transition-colors focus-visible:outline-2 focus-visible:outline-[#f26522] rounded">
+              <span>Lihat Semua Angkutan Penumpang</span>
+              <span class="text-[#f26522] group-hover:translate-x-1 transition-transform">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 7 Cards Row (Horizontal scroll on mobile/tablet, 7-col grid on wide screens) -->
+        <div class="flex gap-4 overflow-x-auto pb-4 pt-1 snap-x snap-mandatory scroll-smooth lg:grid lg:grid-cols-7 lg:gap-4 no-scrollbar">
+          
+          <!-- Card 1: Toilet -->
+          <div class="flex-none w-36 sm:w-40 lg:w-auto snap-start group">
+            <div class="aspect-[1/1.12] rounded-2xl overflow-hidden bg-slate-100 shadow-sm border border-slate-100">
+              <img src="images/facility-toilet.jpg" alt="Fasilitas Toilet Bersih Stasiun KAI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="mt-2.5">
+              <h3 class="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-[#f26522] transition-colors">Toilet</h3>
+            </div>
+          </div>
+
+          <!-- Card 2: ATM Center -->
+          <div class="flex-none w-36 sm:w-40 lg:w-auto snap-start group">
+            <div class="aspect-[1/1.12] rounded-2xl overflow-hidden bg-slate-100 shadow-sm border border-slate-100">
+              <img src="images/facility-atm.jpg" alt="Fasilitas ATM Center Stasiun KAI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="mt-2.5">
+              <h3 class="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-[#f26522] transition-colors">ATM Center</h3>
+            </div>
+          </div>
+
+          <!-- Card 3: Face Recognition Boarding -->
+          <div class="flex-none w-36 sm:w-40 lg:w-auto snap-start group">
+            <div class="aspect-[1/1.12] rounded-2xl overflow-hidden bg-slate-100 shadow-sm border border-slate-100">
+              <img src="images/facility-face-recognition.jpg" alt="Face Recognition Boarding Gate KAI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="mt-2.5">
+              <h3 class="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-[#f26522] transition-colors leading-tight">Face Recognition Boarding</h3>
+            </div>
+          </div>
+
+          <!-- Card 4: E-Boarding System -->
+          <div class="flex-none w-36 sm:w-40 lg:w-auto snap-start group">
+            <div class="aspect-[1/1.12] rounded-2xl overflow-hidden bg-slate-100 shadow-sm border border-slate-100">
+              <img src="images/facility-e-boarding.jpg" alt="E-Boarding System Kiosk Stasiun KAI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="mt-2.5">
+              <h3 class="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-[#f26522] transition-colors leading-tight">E-Boarding System</h3>
+            </div>
+          </div>
+
+          <!-- Card 5: Water Station -->
+          <div class="flex-none w-36 sm:w-40 lg:w-auto snap-start group">
+            <div class="aspect-[1/1.12] rounded-2xl overflow-hidden bg-slate-100 shadow-sm border border-slate-100">
+              <img src="images/facility-water-station.jpg" alt="Drinking Water Station Isi Ulang Air Minum Stasiun KAI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="mt-2.5">
+              <h3 class="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-[#f26522] transition-colors">Water Station</h3>
+            </div>
+          </div>
+
+          <!-- Card 6: Coworking Space -->
+          <div class="flex-none w-36 sm:w-40 lg:w-auto snap-start group">
+            <div class="aspect-[1/1.12] rounded-2xl overflow-hidden bg-slate-100 shadow-sm border border-slate-100">
+              <img src="images/facility-coworking.jpg" alt="Coworking Space Ruang Tunggu Nyaman Stasiun KAI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="mt-2.5">
+              <h3 class="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-[#f26522] transition-colors">Coworking Space</h3>
+            </div>
+          </div>
+
+          <!-- Card 7: Lost & Found -->
+          <div class="flex-none w-36 sm:w-40 lg:w-auto snap-start group">
+            <div class="aspect-[1/1.12] rounded-2xl overflow-hidden bg-slate-100 shadow-sm border border-slate-100">
+              <img src="images/facility-lost-found.jpg" alt="Layanan Penitipan dan Barang Hilang Lost &amp; Found Stasiun KAI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="mt-2.5">
+              <h3 class="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-[#f26522] transition-colors">Lost &amp; Found</h3>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. CERITA PERJALANAN: INTERACTIVE PASSENGER STORY SLIDER (Exact match of user uploaded screenshots) -->
+    <section id="cerita-perjalanan" aria-labelledby="story-heading" class="py-14 sm:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header -->
+        <div class="mb-8 sm:mb-10">
+          <span class="text-xs font-semibold uppercase tracking-[0.25em] text-slate-400 block mb-2">
+            CERITA PERJALANAN
+          </span>
+          <h2 id="story-heading" class="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight">
+            Ada Cerita di Setiap Perjalanan
+          </h2>
+        </div>
+
+        <!-- Slider Card Container -->
+        <div class="relative bg-[#1d275e] rounded-3xl overflow-hidden shadow-2xl p-6 sm:p-10 lg:p-12 text-white">
+          
+          <!-- Slide Items Wrapper -->
+          <div id="story-slider-wrapper" class="relative min-h-[360px] sm:min-h-[320px] flex items-center select-none">
+            
+            <!-- Slide 1: Ibrahim -->
+            <div class="story-slide w-full grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-10 items-center transition-opacity duration-300 opacity-100" data-index="0">
+              <div class="md:col-span-5 flex justify-center">
+                <div class="w-full max-w-[340px] aspect-[4/3] rounded-2xl overflow-hidden shadow-lg border border-white/10">
+                  <img src="images/story-ibrahim.jpg" alt="Ibrahim - Karyawan, pengguna setia KAI" class="w-full h-full object-cover">
+                </div>
+              </div>
+              <div class="md:col-span-7 flex flex-col justify-between h-full">
+                <div>
+                  <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-3">KAI selalu tepat waktu!</h3>
+                  <p class="text-xs sm:text-sm lg:text-base text-slate-200 leading-relaxed font-normal">
+                    Hampir setiap hari saya perjalanan ke Jakarta. Kereta selalu ontime jadi waktu perjalanan saya ke jakarta lebih efisien. Saya bisa mengatur jadwal dengan baik karena selalu terhindar dari ketidakpastian akibat kemacetan. Kereta api telah menjadi pilihan transportasi utama saya.
+                  </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-white/10">
+                  <div class="font-bold text-white text-base">Ibrahim, 23</div>
+                  <div class="text-xs text-slate-300">Karyawan</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2: Putri -->
+            <div class="story-slide hidden w-full grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-10 items-center transition-opacity duration-300 opacity-0" data-index="1">
+              <div class="md:col-span-5 flex justify-center">
+                <div class="w-full max-w-[340px] aspect-[4/3] rounded-2xl overflow-hidden shadow-lg border border-white/10">
+                  <img src="images/story-putri.jpg" alt="Putri - Mahasiswa pengguna KA lokal" class="w-full h-full object-cover">
+                </div>
+              </div>
+              <div class="md:col-span-7 flex flex-col justify-between h-full">
+                <div>
+                  <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-3">Perjalanan dari kampus ke rumah rasanya lebih santai.</h3>
+                  <p class="text-xs sm:text-sm lg:text-base text-slate-200 leading-relaxed font-normal">
+                    Salah satu alasan saya senang naik kereta lokal adalah karena di setiap perjalanan saya bisa menikmati pemandangan yang indah di sepanjang rute. Pemandangan ini membuat perjalanan terasa lebih menyenangkan dan jadi penghilang penat setelah kuliah seharian. Selain itu, harga tiketnya jug terjangkau, cocok untuk saya dan teman-teman. Dengan biaya yang hemat, kami tetap bisa bepergian dengan nyaman, sehingga kereta lokal selalu menjadi pilihan utama saat ingin bepergian bersama.
+                  </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-white/10">
+                  <div class="font-bold text-white text-base">Putri, 21</div>
+                  <div class="text-xs text-slate-300">Mahasiswa</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3: Restu dan Alya -->
+            <div class="story-slide hidden w-full grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-10 items-center transition-opacity duration-300 opacity-0" data-index="2">
+              <div class="md:col-span-5 flex justify-center">
+                <div class="w-full max-w-[340px] aspect-[4/3] rounded-2xl overflow-hidden shadow-lg border border-white/10">
+                  <img src="images/story-restu-alya.jpg" alt="Restu dan Alya - Pasangan Muda" class="w-full h-full object-cover">
+                </div>
+              </div>
+              <div class="md:col-span-7 flex flex-col justify-between h-full">
+                <div>
+                  <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-3">Naik kereta itu praktis!</h3>
+                  <p class="text-xs sm:text-sm lg:text-base text-slate-200 leading-relaxed font-normal">
+                    Saya dan Pasangan cukup sering naik kereta lokal. Perjalanan dengan kereta memungkinkan kami tidak perlu bergonta-ganti moda transportasi untuk sampai tujuan. Sehingga perjalanan terasa lebih praktis dan nyaman.
+                  </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-white/10">
+                  <div class="font-bold text-white text-base">Restu dan Alya, 26 dan 24</div>
+                  <div class="text-xs text-slate-300">Pasangan Muda</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 4: Husnayani -->
+            <div class="story-slide hidden w-full grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-10 items-center transition-opacity duration-300 opacity-0" data-index="3">
+              <div class="md:col-span-5 flex justify-center">
+                <div class="w-full max-w-[340px] aspect-[4/3] rounded-2xl overflow-hidden shadow-lg border border-white/10">
+                  <img src="images/story-husnayani.jpg" alt="Husnayani - Lansia pelanggan KAI" class="w-full h-full object-cover">
+                </div>
+              </div>
+              <div class="md:col-span-7 flex flex-col justify-between h-full">
+                <div>
+                  <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-3">Selalu merasa aman, meskipun naik kereta sendirian.</h3>
+                  <p class="text-xs sm:text-sm lg:text-base text-slate-200 leading-relaxed font-normal">
+                    Saya sering naik kereta api untuk mengunjungi cucu di Bekasi. Dengan keamanan di kereta dan banyaknya petugas pengamanan di stasiun, membuat saya merasa aman bepergian sendirian menggunakan kereta api.
+                  </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-white/10">
+                  <div class="font-bold text-white text-base">Husnayani, 58</div>
+                  <div class="text-xs text-slate-300">Lansia</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Slider Navigation Controls (Matching screenshot circle buttons bottom right) -->
+          <div class="mt-6 sm:mt-0 sm:absolute sm:bottom-10 sm:right-12 flex items-center justify-end gap-3 z-10">
+            <button 
+              id="story-prev-btn" 
+              type="button" 
+              aria-label="Cerita Sebelumnya"
+              class="w-10 h-10 rounded-full border border-white/40 hover:border-white text-white flex items-center justify-center transition-all hover:bg-white/15 focus:outline-none focus:ring-2 focus:ring-[#f26522] cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+            <button 
+              id="story-next-btn" 
+              type="button" 
+              aria-label="Cerita Berikutnya"
+              class="w-10 h-10 rounded-full border border-white/40 hover:border-white text-white flex items-center justify-center transition-all hover:bg-white/15 focus:outline-none focus:ring-2 focus:ring-[#f26522] cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. ANAK PERUSAHAAN: KOMPETENSI YANG SALING MELENGKAPI (Exact match of user uploaded screenshot) -->
+    <section id="anak-perusahaan" aria-labelledby="subsidiaries-grid-heading" class="py-14 sm:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header: Tag, Title, Link -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 sm:mb-12">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.25em] text-slate-400 block mb-2">
+              ANAK PERUSAHAAN
+            </span>
+            <h2 id="subsidiaries-grid-heading" class="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight">
+              Kompetensi Yang Saling Melengkapi
+            </h2>
+          </div>
+          <div>
+            <a href="freepage.html" class="group inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#1b365d] hover:text-[#f26522] transition-colors focus-visible:outline-2 focus-visible:outline-[#f26522] rounded">
+              <span>Jelajahi Ekosistem KAI</span>
+              <span class="text-[#f26522] group-hover:translate-x-1 transition-transform">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 6 Subsidiaries Vertical Cards Grid matching screenshot -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
+          
+          <!-- Card 1: KAI Wisata -->
+          <a href="https://kawisata.id" target="_blank" rel="noopener noreferrer" class="group rounded-2xl overflow-hidden aspect-[117/277] shadow-sm hover:shadow-xl transition-all duration-300 relative block border border-slate-100 focus:outline-none focus:ring-2 focus:ring-[#f26522]">
+            <img src="images/sub-kai-wisata.jpg" alt="KAI Wisata - Layanan Kereta Wisata dan Cagar Budaya" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </a>
+
+          <!-- Card 2: KAI Properti -->
+          <a href="https://kaiproperti.id" target="_blank" rel="noopener noreferrer" class="group rounded-2xl overflow-hidden aspect-[117/277] shadow-sm hover:shadow-xl transition-all duration-300 relative block border border-slate-100 focus:outline-none focus:ring-2 focus:ring-[#f26522]">
+            <img src="images/sub-kai-properti.jpg" alt="KAI Properti - Manajemen Properti dan Prasarana" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </a>
+
+          <!-- Card 3: KAI Services -->
+          <a href="https://reska.co.id" target="_blank" rel="noopener noreferrer" class="group rounded-2xl overflow-hidden aspect-[117/277] shadow-sm hover:shadow-xl transition-all duration-300 relative block border border-slate-100 focus:outline-none focus:ring-2 focus:ring-[#f26522]">
+            <img src="images/sub-kai-services.jpg" alt="KAI Services - Layanan Restorasi On-Train dan Hospitality" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </a>
+
+          <!-- Card 4: KAI Commuter -->
+          <a href="https://commuterline.id" target="_blank" rel="noopener noreferrer" class="group rounded-2xl overflow-hidden aspect-[117/277] shadow-sm hover:shadow-xl transition-all duration-300 relative block border border-slate-100 focus:outline-none focus:ring-2 focus:ring-[#f26522]">
+            <img src="images/sub-kai-commuter.jpg" alt="KAI Commuter - Angkutan Kereta Komuter Nasional" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </a>
+
+          <!-- Card 5: KAI Bandara -->
+          <a href="https://railink.co.id" target="_blank" rel="noopener noreferrer" class="group rounded-2xl overflow-hidden aspect-[117/277] shadow-sm hover:shadow-xl transition-all duration-300 relative block border border-slate-100 focus:outline-none focus:ring-2 focus:ring-[#f26522]">
+            <img src="images/sub-kai-bandara.jpg" alt="KAI Bandara - Kereta Ekspres Bandara Terintegrasi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </a>
+
+          <!-- Card 6: KAI Logistik -->
+          <a href="https://kalogistics.co.id" target="_blank" rel="noopener noreferrer" class="group rounded-2xl overflow-hidden aspect-[117/277] shadow-sm hover:shadow-xl transition-all duration-300 relative block border border-slate-100 focus:outline-none focus:ring-2 focus:ring-[#f26522]">
+            <img src="images/sub-kai-logistik.jpg" alt="KAI Logistik - Angkutan Barang dan Kargo Bebas Hambatan" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. KINERJA PERUSAHAAN: PERTUMBUHAN YANG BERKELANJUTAN (Exact match of user uploaded screenshot) -->
+    <section id="kinerja" aria-labelledby="kinerja-heading" class="py-14 sm:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+          
+          <!-- Left Column: Tag, Headline, Narrative, CTA Link -->
+          <div class="lg:col-span-6">
+            <span class="text-xs font-semibold uppercase tracking-[0.25em] text-slate-400 block mb-3">
+              KINERJA PERUSAHAAN
+            </span>
+            <h2 id="kinerja-heading" class="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight leading-tight">
+              Pertumbuhan yang Berkelanjutan
+            </h2>
+            <p class="mt-4 text-sm sm:text-base text-slate-500 leading-relaxed max-w-lg">
+              Capaian finansial yang menunjukkan komitmen KAI untuk terus menciptakan nilai dan memperkuat fondasi bisnis.
+            </p>
+            <div class="mt-6 sm:mt-8">
+              <a href="#kinerja" class="group inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#1b365d] hover:text-[#f26522] transition-colors focus-visible:outline-2 focus-visible:outline-[#f26522] rounded">
+                <span>Ikhtisar Keuangan</span>
+                <span class="text-[#f26522] group-hover:translate-x-1 transition-transform">&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: 3 Financial Metrics Stacked -->
+          <div class="lg:col-span-6 flex flex-col justify-between">
+            
+            <!-- Metric 1: EBITDA -->
+            <div class="pb-6">
+              <div class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">
+                EBITDA SMESTER I TAHUN 2026
+              </div>
+              <div class="flex items-baseline gap-2">
+                <span class="text-2xl sm:text-3xl font-light text-slate-700">&gt;</span>
+                <span class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">5</span>
+                <span class="text-xs sm:text-sm font-semibold text-slate-700 ml-1">Triliun Rupiah</span>
+              </div>
+            </div>
+
+            <hr class="border-t border-slate-200">
+
+            <!-- Metric 2: Laba Bruto -->
+            <div class="py-6">
+              <div class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">
+                LABA BRUTO SMESTER I TAHUN 2026
+              </div>
+              <div class="flex items-baseline gap-2">
+                <span class="text-2xl sm:text-3xl font-light text-slate-700">&gt;</span>
+                <span class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">6</span>
+                <span class="text-xs sm:text-sm font-semibold text-slate-700 ml-1">Triliun Rupiah</span>
+              </div>
+            </div>
+
+            <hr class="border-t border-slate-200">
+
+            <!-- Metric 3: Pendapatan -->
+            <div class="pt-6">
+              <div class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">
+                PENDAPATAN SMESTER I TAHUN 2026
+              </div>
+              <div class="flex items-baseline gap-2">
+                <span class="text-2xl sm:text-3xl font-light text-slate-700">&gt;</span>
+                <span class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">17</span>
+                <span class="text-xs sm:text-sm font-semibold text-slate-700 ml-1">Triliun Rupiah</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 9. LATEST PUBLICATIONS & NEWS: "PUBLIKASI TERBARU" (Exact match of user uploaded screenshot) -->
+    <section id="publikasi" aria-labelledby="news-heading" class="py-14 sm:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header: Title on left, Link on right -->
+        <div class="flex items-center justify-between mb-8 sm:mb-10">
+          <h2 id="news-heading" class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+            Publikasi Terbaru
+          </h2>
+          <a href="https://www.kai.id/information/full_news" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#1b365d] hover:text-[#f26522] transition-colors focus-visible:outline-2 focus-visible:outline-[#f26522] rounded">
+            <span>Lihat Semua</span>
+            <span class="text-[#f26522] group-hover:translate-x-1 transition-transform">&rarr;</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+          
+          <!-- Left Column: Featured Big News Card -->
+          <article class="lg:col-span-6 flex flex-col group">
+            <a href="https://www.kai.id/information/full_news" target="_blank" rel="noopener noreferrer" class="relative rounded-2xl overflow-hidden block w-full h-full shadow-md hover:shadow-xl transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[#f26522] cursor-pointer" aria-label="Baca siaran pers: Liburan Akhir Tahun Makin Hemat! 737 Ribu Tiket Kereta Diskon 30 Persen Masih Tersedia">
+              <img src="images/news-featured.jpg" alt="Liburan Akhir Tahun Makin Hemat! 737 Ribu Tiket Kereta Diskon 30 Persen Masih Tersedia" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-500">
+            </a>
+          </article>
+
+          <!-- Right Column: 4 Articles List with Dividers and Clickable Links -->
+          <div class="lg:col-span-6 flex flex-col justify-between py-1">
+            
+            <!-- Article 1 -->
+            <article>
+              <a href="https://www.kai.id/information/full_news" target="_blank" rel="noopener noreferrer" class="group block py-2 sm:py-2.5 transition-colors focus:outline-none focus:ring-2 focus:ring-[#f26522] rounded-lg cursor-pointer" aria-label="Baca berita: 734 Ribu Tiket Nataru Terjual, Yuk Rencanakan Perjalanan Akhir Tahun dari Sekarang!">
+                <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-400 block mb-1">
+                  PROMOSI
+                </span>
+                <h3 class="text-sm sm:text-base font-bold text-slate-900 group-hover:text-[#f26522] transition-colors leading-snug">
+                  734 Ribu Tiket Nataru Terjual, Yuk Rencanakan Perjalanan Akhir Tahun dari Sekarang!
+                </h3>
+                <time datetime="2026-11-24" class="text-xs text-slate-400 block mt-1.5">
+                  24 November 2026
+                </time>
+              </a>
+            </article>
+
+            <hr class="border-t border-slate-200 my-2.5 sm:my-3">
+
+            <!-- Article 2 -->
+            <article>
+              <a href="https://www.kai.id/information/full_news" target="_blank" rel="noopener noreferrer" class="group block py-2 sm:py-2.5 transition-colors focus:outline-none focus:ring-2 focus:ring-[#f26522] rounded-lg cursor-pointer" aria-label="Baca berita: Yuk, Manfaatkan Diskon 30 Persen Tiket KA Nataru! 749 Ribu Kuota Masih Tersedia">
+                <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-400 block mb-1">
+                  PROMOSI
+                </span>
+                <h3 class="text-sm sm:text-base font-bold text-slate-900 group-hover:text-[#f26522] transition-colors leading-snug">
+                  Yuk, Manfaatkan Diskon 30 Persen Tiket KA Nataru! 749 Ribu Kuota Masih Tersedia
+                </h3>
+                <time datetime="2026-11-23" class="text-xs text-slate-400 block mt-1.5">
+                  23 November 2026
+                </time>
+              </a>
+            </article>
+
+            <hr class="border-t border-slate-200 my-2.5 sm:my-3">
+
+            <!-- Article 3 -->
+            <article>
+              <a href="https://www.kai.id/information/full_news" target="_blank" rel="noopener noreferrer" class="group block py-2 sm:py-2.5 transition-colors focus:outline-none focus:ring-2 focus:ring-[#f26522] rounded-lg cursor-pointer" aria-label="Baca berita: Yuk, Rencanakan Libur Nataru dengan Kereta! 1,98 Juta Tiket Masih Tersedia">
+                <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-400 block mb-1">
+                  PROMOSI
+                </span>
+                <h3 class="text-sm sm:text-base font-bold text-slate-900 group-hover:text-[#f26522] transition-colors leading-snug">
+                  Yuk, Rencanakan Libur Nataru dengan Kereta! 1,98 Juta Tiket Masih Tersedia
+                </h3>
+                <time datetime="2026-11-23" class="text-xs text-slate-400 block mt-1.5">
+                  23 November 2026
+                </time>
+              </a>
+            </article>
+
+            <hr class="border-t border-slate-200 my-2.5 sm:my-3">
+
+            <!-- Article 4 -->
+            <article>
+              <a href="https://www.kai.id/information/full_news" target="_blank" rel="noopener noreferrer" class="group block py-2 sm:py-2.5 transition-colors focus:outline-none focus:ring-2 focus:ring-[#f26522] rounded-lg cursor-pointer" aria-label="Baca berita: Dirut KAI Pastikan Pendampingan Tiga Petugas KA Siantar Ekspres hingga Pulih">
+                <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-400 block mb-1">
+                  KORPORASI
+                </span>
+                <h3 class="text-sm sm:text-base font-bold text-slate-900 group-hover:text-[#f26522] transition-colors leading-snug">
+                  Dirut KAI Pastikan Pendampingan Tiga Petugas KA Siantar Ekspres hingga Pulih
+                </h3>
+                <time datetime="2026-11-22" class="text-xs text-slate-400 block mt-1.5">
+                  22 November 2026
+                </time>
+              </a>
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 10. VIBRANT GRADIENT PROMO BANNER: ACCESS BY KAI (Matching screenshot Section 10) -->
+    <section id="aplikasi-kai" aria-labelledby="banner-app-heading" class="py-14 sm:py-18 bg-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Gradient Banner matching the purple-blue-to-pink gradient in screenshot -->
+        <div class="relative bg-gradient-to-r from-blue-700 via-indigo-600 to-rose-500 rounded-3xl p-8 sm:p-12 text-white shadow-2xl overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+            
+            <div class="lg:col-span-8">
+              <div class="w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center font-black text-xl mb-4">
+                🚆
+              </div>
+              <h2 id="banner-app-heading" class="text-2xl sm:text-3xl md:text-4xl font-black leading-tight">
+                Download Aplikasi Access by KAI dan Nikmati Berbagai Kemudahan
+              </h2>
+              <p class="mt-3 text-slate-100 text-sm sm:text-base leading-relaxed max-w-2xl">
+                Satu aplikasi untuk seluruh mobilitas: pemesanan tiket kereta antarkota, KA lokal, KRL Commuter Line, Face Recognition, live tracking jadwal, hingga poin loyalty RailPoint.
+              </p>
+              
+              <div class="mt-8 flex flex-wrap items-center gap-4">
+                <a href="https://play.google.com/store/apps/details?id=com.kai.kaitaccess" target="_blank" rel="noopener noreferrer" class="hover:opacity-90 transition-opacity focus:outline-2 focus:outline-white rounded-lg">
+                  <img src="images/google-play.svg" alt="Download on Google Play" class="h-11 w-auto">
+                </a>
+                <a href="https://apps.apple.com/id/app/access-by-kai/id1459424424" target="_blank" rel="noopener noreferrer" class="hover:opacity-90 transition-opacity focus:outline-2 focus:outline-white rounded-lg">
+                  <img src="images/app-store.svg" alt="Download on App Store" class="h-11 w-auto">
+                </a>
+              </div>
+            </div>
+
+            <!-- Phone mockup preview on right -->
+            <div class="lg:col-span-4 flex justify-center">
+              <img src="images/app-access.svg" alt="Mockup Aplikasi Access by KAI" class="max-h-72 w-auto drop-shadow-2xl">
+            </div>
+
+          </div>
+
+          <!-- Abstract decorative background glow circles -->
+          <div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-white/10 blur-3xl pointer-events-none"></div>
+          <div class="absolute -left-20 -top-20 w-80 h-80 rounded-full bg-rose-400/20 blur-3xl pointer-events-none"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 11. CORPORATE PPID & PROCUREMENT LINKS (Matching screenshot Section 11) -->
+    <section id="informasi" aria-labelledby="info-heading" class="py-14 sm:py-16 bg-white border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#1b365d] transition-colors">
+            <span class="text-2xl block mb-2">📑</span>
+            <h3 class="text-lg font-bold text-[#1b365d] mb-1">Keterbukaan Informasi (PPID)</h3>
+            <p class="text-xs text-slate-600 mb-4">Akses permohonan informasi publik secara transparan sesuai Undang-Undang Keterbukaan Informasi Publik.</p>
+            <a href="#informasi" class="text-xs font-bold text-[#f26522] hover:underline">Akses Portal PPID KAI →</a>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#1b365d] transition-colors">
+            <span class="text-2xl block mb-2">⚖️</span>
+            <h3 class="text-lg font-bold text-[#1b365d] mb-1">Whistleblowing System</h3>
+            <p class="text-xs text-slate-600 mb-4">Saluran pelaporan pelanggaran etika dan kepatuhan yang independen, rahasia, dan terpercaya.</p>
+            <a href="#informasi" class="text-xs font-bold text-[#f26522] hover:underline">Laporkan Pelanggaran (WBS) →</a>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#1b365d] transition-colors">
+            <span class="text-2xl block mb-2">📦</span>
+            <h3 class="text-lg font-bold text-[#1b365d] mb-1">Pengadaan &amp; Lelang BUMN</h3>
+            <p class="text-xs text-slate-600 mb-4">Informasi tender pengadaan barang dan jasa serta pelelangan aset resmi PT Kereta Api Indonesia.</p>
+            <a href="#informasi" class="text-xs font-bold text-[#f26522] hover:underline">Sistem e-Procurement →</a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 12. OFFICIAL FOOTER (Deep Royal Navy matching screenshot) -->
+  <footer id="kontak" class="bg-[#0f1f3d] text-slate-300 pt-16 pb-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- Col 1: Brand & Head Office -->
+        <div>
+          <a href="#beranda" class="inline-block mb-4 focus:outline-2 focus:outline-[#f26522] rounded p-1" aria-label="Beranda KAI">
+            <img src="images/logo-kai-white.svg" alt="Logo KAI Putih" class="h-10 w-auto">
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">
+            Anda adalah Prioritas Kami. KAI berkomitmen menyediakan solusi transportasi perkeretaapian aman, nyaman, dan andal di seluruh Indonesia.
+          </p>
+          <div class="text-xs text-slate-400 space-y-1">
+            <p class="font-bold text-slate-200">Kantor Pusat:</p>
+            <p>Jl. Perintis Kemerdekaan No. 1, Bandung 40117, Jawa Barat, Indonesia</p>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigasi Proyek & Akademik -->
+        <div>
+          <h3 class="text-base font-bold text-white mb-4">Navigasi Proyek</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="index.html" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">Home (Portal KAI)</a></li>
+            <li><a href="biodata.html" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">Biodata Mahasiswa</a></li>
+            <li><a href="contact_us.html" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">Contact Us (Registrasi)</a></li>
+            <li><a href="posts.html" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">Posts (Fetch API)</a></li>
+            <li><a href="freepage.html" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">Free Page (Explore KAI)</a></li>
+          </ul>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-orange-300 mt-5 mb-2">Tautan Universitas</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="https://fti.unai.edu" target="_blank" rel="noopener noreferrer" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">FTI UNAI ↗</a></li>
+            <li><a href="https://unai.edu" target="_blank" rel="noopener noreferrer" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">UNAI Website ↗</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Produk & Informasi KAI -->
+        <div>
+          <h3 class="text-base font-bold text-white mb-4">Produk &amp; Korporasi</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#tentang" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">Profil Perusahaan &amp; Sejarah</a></li>
+            <li><a href="#layanan" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">Angkutan Penumpang &amp; Barang</a></li>
+            <li><a href="#fasilitas" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">Fasilitas &amp; Face Recognition</a></li>
+            <li><a href="#publikasi" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">Siaran Pers &amp; Publikasi</a></li>
+            <li><a href="#kinerja" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">Kinerja Keuangan</a></li>
+            <li><a href="#informasi" class="hover:text-[#f26522] transition-colors focus:outline-none focus:underline">Keterbukaan Informasi (PPID)</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Layanan Pelanggan & Media Sosial -->
+        <div>
+          <h3 class="text-base font-bold text-white mb-4">Hubungi Kami</h3>
+          <div class="space-y-3 text-sm text-slate-400">
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-[#f26522]">📞</span>
+              <div>
+                <span class="text-xs text-slate-400 block">Contact Center 24 Jam:</span>
+                <span class="font-bold text-white">121 / (021) 121</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-[#f26522]">💬</span>
+              <div>
+                <span class="text-xs text-slate-400 block">WhatsApp Resmi:</span>
+                <span class="font-bold text-white">0811-1211-1121</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-[#f26522]">✉️</span>
+              <div>
+                <span class="text-xs text-slate-400 block">Email Layanan:</span>
+                <span class="font-bold text-white">cs@kai.id</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Media Icons -->
+          <div class="mt-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-300 block mb-3">Ikuti Media Sosial KAI</span>
+            <div class="flex items-center space-x-3">
+              <a href="https://facebook.com/keretaapikita" target="_blank" rel="noopener noreferrer" aria-label="Facebook Kereta Api Kita" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#f26522] text-white flex items-center justify-center transition-colors focus:outline-2 focus:outline-white">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.374 14.5 5 15.667 5H18V0h-3.808C10.596 0 9 1.583 9 4.615V8z"/></svg>
+              </a>
+              <a href="https://twitter.com/keretaapikita" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X Kereta Api Kita" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#f26522] text-white flex items-center justify-center transition-colors focus:outline-2 focus:outline-white">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a href="https://instagram.com/kai121_" target="_blank" rel="noopener noreferrer" aria-label="Instagram KAI 121" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#f26522] text-white flex items-center justify-center transition-colors focus:outline-2 focus:outline-white">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <a href="https://youtube.com/@keretaapikita" target="_blank" rel="noopener noreferrer" aria-label="YouTube Kereta Api Kita" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#f26522] text-white flex items-center justify-center transition-colors focus:outline-2 focus:outline-white">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar: Copyright & Terms -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
+        <p>© 2026 PT Kereta Api Indonesia (Persero). Seluruh hak cipta dilindungi undang-undang.</p>
+        <div class="flex items-center space-x-4">
+          <a href="#informasi" class="hover:text-slate-200 transition-colors focus:outline-none focus:underline">Kebijakan Privasi</a>
+          <span>•</span>
+          <a href="#informasi" class="hover:text-slate-200 transition-colors focus:outline-none focus:underline">Syarat &amp; Ketentuan</a>
+          <span>•</span>
+          <a href="#informasi" class="hover:text-slate-200 transition-colors focus:outline-none focus:underline">Peta Situs</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING ACCESS BY KAI ASSISTANT WIDGET (STAYS FIXED ON SCROLL) -->
+  <div class="fixed bottom-6 right-6 z-50 flex items-center group">
+    <!-- Tooltip label on hover -->
+    <span class="hidden sm:inline-block absolute right-16 bg-[#0f2544] text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none whitespace-nowrap border border-slate-700">
+      Access by KAI
+    </span>
+    <a href="#aplikasi-kai" title="Asisten Virtual Access by KAI" aria-label="Buka Asisten Digital Access by KAI" class="relative w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-white shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 focus:outline-2 focus:outline-[#f26522] border border-slate-200 ring-2 ring-purple-500/20 group">
+      <!-- Ambient Glow effect -->
+      <span class="absolute inset-0 rounded-full bg-gradient-to-tr from-purple-600 via-pink-500 to-indigo-600 opacity-20 blur-sm group-hover:opacity-40 transition-opacity"></span>
+      <!-- Vector Logo of Access by KAI matching user's image -->
+      <svg class="w-7 h-7 sm:w-8 sm:h-8 relative z-10" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="accessGradFixed" x1="15" y1="15" x2="85" y2="85" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#7c3aed"/>
+            <stop offset="45%" stop-color="#c026d3"/>
+            <stop offset="80%" stop-color="#e11d48"/>
+            <stop offset="100%" stop-color="#ea580c"/>
+          </linearGradient>
+          <linearGradient id="swooshGradFixed" x1="10" y1="65" x2="85" y2="35" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="35%" stop-color="#38bdf8"/>
+            <stop offset="100%" stop-color="#0284c7"/>
+          </linearGradient>
+        </defs>
+        <!-- Stylized Italic "A" -->
+        <path d="M43 16 L22 80 L36 80 L42 60 L60 60 L64 80 L79 80 L58 16 Z M46 46 L51 29 L56 46 Z" fill="url(#accessGradFixed)" />
+        <!-- Dynamic Speed Swoosh -->
+        <path d="M15 63 C 35 55, 55 45, 87 32" stroke="url(#swooshGradFixed)" stroke-width="4.5" stroke-linecap="round"/>
+        <!-- Speed dashes / trail -->
+        <line x1="68" y1="41" x2="73" y2="39" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="77" y1="37" x2="83" y2="34.5" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- FLOATING BACK TO TOP BUTTON -->
+  <button id="back-to-top" type="button" aria-label="Kembali ke atas" class="fixed bottom-22 right-6 z-40 w-12 h-12 rounded-full bg-gradient-to-tr from-[#1b365d] to-[#0284c7] hover:from-[#f26522] hover:to-[#ea580c] text-white flex items-center justify-center shadow-2xl transition-all duration-300 focus:outline-2 focus:outline-white border-2 border-white/40 cursor-pointer hover:scale-110 opacity-0 pointer-events-none">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+    </svg>
+  </button>
+
+  <!-- JAVASCRIPT: MOBILE DRAWER, SUBSIDIARIES TABS, BACK-TO-TOP -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Mobile Menu Toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => {
+          const isExpanded = mobileBtn.getAttribute('aria-expanded') === 'true';
+          mobileBtn.setAttribute('aria-expanded', !isExpanded);
+          mobileMenu.classList.toggle('hidden');
+          iconOpen.classList.toggle('hidden');
+          iconClose.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // 2. Subsidiaries Tab Bar Switcher (Matching screenshot dark pills)
+      const subTabs = document.querySelectorAll('.sub-tab');
+      const subContents = document.querySelectorAll('.sub-content');
+
+      subTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          subTabs.forEach(t => {
+            t.classList.remove('bg-[#0f2544]', 'text-white', 'border-slate-700');
+            t.classList.add('bg-white', 'text-slate-700', 'border-slate-300');
+          });
+          tab.classList.add('bg-[#0f2544]', 'text-white', 'border-slate-700');
+          tab.classList.remove('bg-white', 'text-slate-700', 'border-slate-300');
+
+          const targetId = tab.getAttribute('data-target');
+          subContents.forEach(content => {
+            if (content.id === targetId) {
+              content.classList.remove('hidden');
+            } else {
+              content.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 2b. Core Services Accordion Controller (Matching https://www.kai.id)
+      const serviceItems = document.querySelectorAll('.service-accordion-item');
+      serviceItems.forEach(item => {
+        const toggleBtn = item.querySelector('.service-toggle-btn');
+        const content = item.querySelector('.service-content');
+        if (toggleBtn && content) {
+          toggleBtn.addEventListener('click', () => {
+            const isCurrentlyExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+
+            // Close all accordion items
+            serviceItems.forEach(otherItem => {
+              const otherBtn = otherItem.querySelector('.service-toggle-btn');
+              const otherContent = otherItem.querySelector('.service-content');
+              if (otherBtn && otherContent) {
+                otherBtn.setAttribute('aria-expanded', 'false');
+                otherContent.classList.add('hidden');
+              }
+            });
+
+            // If it was closed, open it
+            if (!isCurrentlyExpanded) {
+              toggleBtn.setAttribute('aria-expanded', 'true');
+              content.classList.remove('hidden');
+            }
+          });
+        }
+      });
+
+      // 3. Back To Top Floating Button
+      const backToTopBtn = document.getElementById('back-to-top');
+      if (backToTopBtn) {
+        window.addEventListener('scroll', () => {
+          if (window.scrollY > 300) {
+            backToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+            backToTopBtn.classList.add('opacity-100');
+          } else {
+            backToTopBtn.classList.add('opacity-0', 'pointer-events-none');
+            backToTopBtn.classList.remove('opacity-100');
+          }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      // 4. YouTube Scenic Video Player Switcher
+      const playBtn = document.getElementById('play-video-btn');
+      const thumbContainer = document.getElementById('video-thumbnail-container');
+      const embedContainer = document.getElementById('video-embed-container');
+      const ytPlayer = document.getElementById('youtube-player');
+      const closeVideoBtn = document.getElementById('close-video-btn');
+      const youtubeUrl = "https://www.youtube.com/embed/3eo2xbqUmDY?autoplay=1&rel=0";
+
+      function playVideo() {
+        if (ytPlayer && embedContainer && thumbContainer) {
+          ytPlayer.src = youtubeUrl;
+          embedContainer.classList.remove('hidden');
+          thumbContainer.classList.add('hidden');
+        }
+      }
+
+      function stopVideo() {
+        if (ytPlayer && embedContainer && thumbContainer) {
+          ytPlayer.src = "";
+          embedContainer.classList.add('hidden');
+          thumbContainer.classList.remove('hidden');
+        }
+      }
+
+      if (playBtn) {
+        playBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          playVideo();
+        });
+      }
+
+      if (thumbContainer) {
+        thumbContainer.addEventListener('click', playVideo);
+      }
+
+      if (closeVideoBtn) {
+        closeVideoBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          stopVideo();
+        });
+      }
+
+      // 5. Interactive Passenger Story Carousel Slider
+      const storySlides = document.querySelectorAll('.story-slide');
+      const prevStoryBtn = document.getElementById('story-prev-btn');
+      const nextStoryBtn = document.getElementById('story-next-btn');
+      const sliderWrapper = document.getElementById('story-slider-wrapper');
+      let currentStoryIndex = 0;
+      let storyAutoInterval = null;
+
+      function showStory(index) {
+        if (!storySlides.length) return;
+        if (index < 0) index = storySlides.length - 1;
+        if (index >= storySlides.length) index = 0;
+        currentStoryIndex = index;
+
+        storySlides.forEach((slide, i) => {
+          if (i === currentStoryIndex) {
+            slide.classList.remove('hidden');
+            requestAnimationFrame(() => {
+              slide.classList.remove('opacity-0');
+              slide.classList.add('opacity-100');
+            });
+          } else {
+            slide.classList.add('opacity-0');
+            slide.classList.remove('opacity-100');
+            slide.classList.add('hidden');
+          }
+        });
+      }
+
+      function nextStory() {
+        showStory(currentStoryIndex + 1);
+      }
+
+      function prevStory() {
+        showStory(currentStoryIndex - 1);
+      }
+
+      if (prevStoryBtn && nextStoryBtn) {
+        prevStoryBtn.addEventListener('click', () => {
+          prevStory();
+          resetStoryTimer();
+        });
+        nextStoryBtn.addEventListener('click', () => {
+          nextStory();
+          resetStoryTimer();
+        });
+      }
+
+      // Touch Swipe Gesture for mobile devices
+      if (sliderWrapper) {
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        sliderWrapper.addEventListener('touchstart', (e) => {
+          touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+
+        sliderWrapper.addEventListener('touchend', (e) => {
+          touchEndX = e.changedTouches[0].screenX;
+          const diff = touchEndX - touchStartX;
+          if (diff > 40) {
+            prevStory(); // Swiped right
+            resetStoryTimer();
+          } else if (diff < -40) {
+            nextStory(); // Swiped left
+            resetStoryTimer();
+          }
+        }, { passive: true });
+
+        // Pause auto-sliding on hover
+        sliderWrapper.addEventListener('mouseenter', () => clearInterval(storyAutoInterval));
+        sliderWrapper.addEventListener('mouseleave', startStoryTimer);
+      }
+
+      function startStoryTimer() {
+        clearInterval(storyAutoInterval);
+        storyAutoInterval = setInterval(nextStory, 6000);
+      }
+
+      function resetStoryTimer() {
+        clearInterval(storyAutoInterval);
+        startStoryTimer();
+      }
+
+      startStoryTimer();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450">
+  <defs>
+    <linearGradient id="craneSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fdba74"/>
+      <stop offset="60%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="450" fill="url(#craneSky)"/>
+  <!-- Stacked Cargo Containers -->
+  <g>
+    <!-- Blue Container -->
+    <rect x="80" y="200" width="300" height="150" fill="#0284c7" stroke="#0369a1" stroke-width="4"/>
+    <text x="120" y="280" font-family="sans-serif" font-weight="900" font-size="28" fill="#ffffff">KALOG</text>
+    <!-- Green Container -->
+    <rect x="420" y="220" width="280" height="130" fill="#15803d" stroke="#166534" stroke-width="4"/>
+    <text x="460" y="295" font-family="sans-serif" font-weight="900" font-size="26" fill="#ffffff">MAERSK</text>
+    <!-- Red Container -->
+    <rect x="740" y="160" width="320" height="190" fill="#b91c1c" stroke="#991b1b" stroke-width="4"/>
+    <text x="790" y="260" font-family="sans-serif" font-weight="900" font-size="30" fill="#ffffff">KAI CARGO</text>
+  </g>
+  <!-- Reach Stacker Heavy Crane Silhouette -->
+  <g fill="#ea580c">
+    <rect x="480" y="120" width="140" height="240" rx="12"/>
+    <polygon points="550,120 780,40 760,20 520,100"/>
+    <rect x="740" y="30" width="80" height="30" fill="#1e293b"/>
+    <!-- Wheels -->
+    <circle cx="510" cy="380" r="45" fill="#0f172a"/>
+    <circle cx="620" cy="380" r="45" fill="#0f172a"/>
+  </g>
+  <rect width="1200" height="450" fill="black" opacity="0.4"/>
+</svg>

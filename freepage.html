@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore KAI (Free Page) - Galeri, Estimator Rute &amp; Peta | FTI UNAI</title>
+  <meta name="description" content="Ruang kreatif bertema PT Kereta Api Indonesia: galeri perjalanan interaktif, kalkulator estimasi rute & emisi karbon, video profil, dan peta lokasi.">
+  <link rel="icon" type="image/svg+xml" href="images/logo-kai.svg">
+  <!-- Tailwind CSS v4 Browser CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#f8fafc] text-slate-800 antialiased font-sans selection:bg-[#f26522] selection:text-white flex flex-col min-h-screen">
+
+  <!-- TOP UTILITY BAR -->
+  <div class="bg-[#1b2a47] text-white text-xs py-2 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2 sm:gap-3">
+      <div class="flex items-center space-x-2 text-slate-200">
+        <span>Proyek Akhir Pemrograman Web I — Portal PT Kereta Api Indonesia</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1 sm:gap-x-5 text-slate-300 text-xs font-medium">
+        <a href="https://fti.unai.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-orange-300 hover:text-white font-semibold transition-colors focus:outline-none focus:underline">
+          <span>FTI UNAI</span>
+          <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+        <a href="https://unai.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-orange-300 hover:text-white font-semibold transition-colors focus:outline-none focus:underline">
+          <span>UNAI Website</span>
+          <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN HEADER NAVBAR -->
+  <header class="sticky top-0 z-50 bg-[#162744]/95 backdrop-blur-md border-b border-white/10 text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-2 focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none rounded-lg p-1" aria-label="Beranda PT Kereta Api Indonesia">
+          <img src="images/logo-kai-white.svg" alt="Logo KAI" class="h-10 sm:h-11 w-auto">
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center space-x-1 xl:space-x-2 text-sm font-semibold">
+          <a href="index.html" class="px-3.5 py-2 text-white hover:text-[#f26522] hover:bg-white/5 transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">Home</a>
+          <a href="biodata.html" class="px-3.5 py-2 text-white hover:text-[#f26522] hover:bg-white/5 transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">Biodata</a>
+          <a href="contact_us.html" class="px-3.5 py-2 text-white hover:text-[#f26522] hover:bg-white/5 transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">Contact Us</a>
+          <a href="posts.html" class="px-3.5 py-2 text-white hover:text-[#f26522] hover:bg-white/5 transition-colors rounded-lg focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">Posts</a>
+          <a href="freepage.html" aria-current="page" class="px-3.5 py-2 text-[#f26522] bg-white/10 rounded-lg transition-colors focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none">Free Page</a>
+        </nav>
+
+        <div class="flex items-center space-x-3">
+          <a href="#estimator-rute" class="hidden sm:inline-flex items-center gap-1.5 bg-[#f26522] hover:bg-[#d94b0d] text-white text-xs xl:text-sm font-bold px-4 py-2.5 rounded-xl shadow transition-colors focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none">
+            <span>Estimator Rute</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Buka Menu Navigasi" class="lg:hidden p-2.5 rounded-lg text-white hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-[#f26522] focus-visible:outline-none cursor-pointer">
+            <svg id="menu-icon-open" class="w-6 h-6 block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-white/10 bg-[#162744] px-4 pt-3 pb-6 shadow-xl">
+      <nav aria-label="Navigasi Mobile" class="flex flex-col space-y-1">
+        <a href="index.html" class="mobile-link text-white hover:text-[#f26522] hover:bg-white/5 font-semibold px-4 py-2.5 rounded-lg text-base">Home</a>
+        <a href="biodata.html" class="mobile-link text-white hover:text-[#f26522] hover:bg-white/5 font-semibold px-4 py-2.5 rounded-lg text-base">Biodata</a>
+        <a href="contact_us.html" class="mobile-link text-white hover:text-[#f26522] hover:bg-white/5 font-semibold px-4 py-2.5 rounded-lg text-base">Contact Us</a>
+        <a href="posts.html" class="mobile-link text-white hover:text-[#f26522] hover:bg-white/5 font-semibold px-4 py-2.5 rounded-lg text-base">Posts (Fetch API)</a>
+        <a href="freepage.html" aria-current="page" class="mobile-link text-[#f26522] bg-white/10 font-bold px-4 py-2.5 rounded-lg text-base">Free Page (Explore KAI)</a>
+        <hr class="border-white/10 my-2">
+        <div class="flex flex-wrap gap-2 px-4 pt-1">
+          <a href="https://fti.unai.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-[#f26522] text-white text-xs font-semibold px-3 py-2 rounded-lg transition-colors">FTI UNAI ↗</a>
+          <a href="https://unai.edu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-[#f26522] text-white text-xs font-semibold px-3 py-2 rounded-lg transition-colors">UNAI Website ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-grow">
+
+    <!-- CREATIVE HERO SECTION -->
+    <section class="relative bg-[#0f1f3d] text-white py-16 sm:py-24 overflow-hidden">
+      <img src="images/video-thumbnail.jpg" alt="Kereta Api KAI melintasi pemandangan hijau Nusantara" class="absolute inset-0 w-full h-full object-cover opacity-35">
+      <div class="absolute inset-0 bg-gradient-to-r from-[#0f1f3d]/95 via-[#162744]/85 to-[#1b365d]/70"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-300 mb-4">
+          <a href="index.html" class="hover:text-[#f26522] transition-colors">Home</a>
+          <span>/</span>
+          <span class="text-white font-semibold">Free Page</span>
+        </nav>
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.25em] text-[#f26522] mb-2">CREATIVE SPACE • EXPLORE KAI</span>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight max-w-3xl">
+          Jelajah Nusantara di Atas Rel: Galeri, Estimator Rute &amp; Peta Interaktif
+        </h1>
+        <p class="mt-4 text-sm sm:text-base text-slate-200 max-w-2xl leading-relaxed">
+          Halaman kreatif bertema perkeretaapian Indonesia yang menghadirkan galeri visual interaktif dengan filter kategori, kalkulator estimasi perjalanan ramah lingkungan, serta video profil dan peta lokasi.
+        </p>
+
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="#galeri-kai" class="inline-flex items-center gap-2 bg-[#f26522] hover:bg-[#d94b0d] text-white font-bold text-sm px-5 py-3 rounded-xl shadow-lg transition-colors">
+            <span>📸 Galeri Perjalanan</span>
+          </a>
+          <a href="#estimator-rute" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-sm px-5 py-3 rounded-xl backdrop-blur-sm transition-colors">
+            <span>🚆 Estimator Rute &amp; Emisi</span>
+          </a>
+          <a href="#peta-video" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-sm px-5 py-3 rounded-xl backdrop-blur-sm transition-colors">
+            <span>🗺️ Video &amp; Peta Lokasi</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. INTERACTIVE FILTERABLE GALLERY -->
+    <section id="galeri-kai" class="py-14 sm:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#f26522] block mb-2">GALERI PERKERETAAPIAN</span>
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1b365d] tracking-tight">
+              Sorotan Layanan, Fasilitas &amp; Ekosistem KAI
+            </h2>
+            <p class="text-sm text-slate-500 mt-2">Pilih kategori di bawah atau klik kartu mana saja untuk melihat detail lengkapnya.</p>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Kategori Galeri">
+            <button type="button" data-filter="all" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-[#1b365d] text-white shadow-sm transition-all cursor-pointer">
+              Semua
+            </button>
+            <button type="button" data-filter="layanan" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer">
+              Perjalanan &amp; Panorama
+            </button>
+            <button type="button" data-filter="fasilitas" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer">
+              Fasilitas Modern
+            </button>
+            <button type="button" data-filter="ekosistem" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all cursor-pointer">
+              Ekosistem KAI
+            </button>
+          </div>
+        </div>
+
+        <!-- Responsive Gallery Grid -->
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Item 1 -->
+          <article class="gallery-card group bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col"
+            data-category="layanan"
+            data-title="Kereta Api Antarkota &amp; Panorama"
+            data-tag="Perjalanan &amp; Panorama"
+            data-img="images/banner-angkutan-penumpang.jpg"
+            data-desc="Armada kereta api antarkota generasi baru PT KAI menghubungkan berbagai kota besar di Pulau Jawa dan Sumatra dengan kenyamanan kabin ergonomis, ketepatan waktu tinggi, serta jendela panoramik yang memanjakan mata.">
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+              <img src="images/banner-angkutan-penumpang.jpg" alt="Kereta Api Antarkota KAI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#162744]/85 backdrop-blur-sm text-white text-[11px] font-bold">Perjalanan &amp; Panorama</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-bold text-[#1b365d] group-hover:text-[#f26522] transition-colors">Kereta Api Antarkota &amp; Panorama</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 line-clamp-2">Kenyamanan kabin modern dengan ketepatan waktu tinggi melintasi jalur indah Nusantara.</p>
+              </div>
+              <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#f26522]">Lihat Detail →</span>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="gallery-card group bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col"
+            data-category="fasilitas"
+            data-title="Face Recognition Boarding Gate"
+            data-tag="Fasilitas Modern"
+            data-img="images/facility-face-recognition.jpg"
+            data-desc="Inovasi pemindaian wajah di gerbang boarding stasiun memungkinkan pelanggan masuk ke peron hanya dalam hitungan detik tanpa perlu mencetak boarding pass kertas—lebih cepat, praktis, dan ramah lingkungan.">
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+              <img src="images/facility-face-recognition.jpg" alt="Face Recognition Boarding KAI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#f26522]/90 backdrop-blur-sm text-white text-[11px] font-bold">Fasilitas Modern</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-bold text-[#1b365d] group-hover:text-[#f26522] transition-colors">Face Recognition Boarding Gate</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 line-clamp-2">Boarding cepat tanpa tiket kertas hanya dengan satu detik pemindaian wajah di stasiun.</p>
+              </div>
+              <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#f26522]">Lihat Detail →</span>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="gallery-card group bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col"
+            data-category="fasilitas"
+            data-title="Coworking Space &amp; Water Station"
+            data-tag="Fasilitas Modern"
+            data-img="images/facility-coworking.jpg"
+            data-desc="Stasiun-stasiun utama KAI kini dilengkapi coworking space nyaman ber-Wi-Fi cepat dan Drinking Water Station gratis agar mahasiswa maupun pekerja tetap produktif dan mengurangi sampah botol plastik sekali pakai.">
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+              <img src="images/facility-coworking.jpg" alt="Coworking Space Stasiun KAI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#f26522]/90 backdrop-blur-sm text-white text-[11px] font-bold">Fasilitas Modern</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-bold text-[#1b365d] group-hover:text-[#f26522] transition-colors">Coworking Space Stasiun</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 line-clamp-2">Ruang tunggu produktif bagi mahasiswa dan profesional sebelum keberangkatan kereta.</p>
+              </div>
+              <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#f26522]">Lihat Detail →</span>
+            </div>
+          </article>
+
+          <!-- Item 4 -->
+          <article class="gallery-card group bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col"
+            data-category="layanan"
+            data-title="Jalur Scenic Pegunungan Priangan"
+            data-tag="Perjalanan &amp; Panorama"
+            data-img="images/video-thumbnail.jpg"
+            data-desc="Koridor Bandung – Garut – Banjar hingga Yogyakarta terkenal dengan pemandangan terasering sawah, jembatan tinggi bersejarah, dan panorama pegunungan hijau yang memukau sepanjang perjalanan.">
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+              <img src="images/video-thumbnail.jpg" alt="Pemandangan Jalur Rel Pegunungan" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#162744]/85 backdrop-blur-sm text-white text-[11px] font-bold">Perjalanan &amp; Panorama</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-bold text-[#1b365d] group-hover:text-[#f26522] transition-colors">Jalur Scenic Pegunungan Priangan</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 line-clamp-2">Salah satu rute kereta api terindah di Indonesia dengan hamparan sawah dan bukit hijau.</p>
+              </div>
+              <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#f26522]">Lihat Detail →</span>
+            </div>
+          </article>
+
+          <!-- Item 5 -->
+          <article class="gallery-card group bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col"
+            data-category="ekosistem"
+            data-title="KAI Commuter &amp; Mobilitas Urban"
+            data-tag="Ekosistem KAI"
+            data-img="images/sub-kai-commuter.jpg"
+            data-desc="KAI Commuter melayani ratusan juta perjalanan penumpang komuter setiap tahunnya di wilayah Jabodetabek, Bandung Raya, Yogyakarta-Solo, dan Surabaya untuk mengurai kemacetan perkotaan.">
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+              <img src="images/sub-kai-commuter.jpg" alt="KAI Commuter Line" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-emerald-600/90 backdrop-blur-sm text-white text-[11px] font-bold">Ekosistem KAI</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-bold text-[#1b365d] group-hover:text-[#f26522] transition-colors">KAI Commuter &amp; Mobilitas Urban</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 line-clamp-2">Tulang punggung transportasi massal harian di kawasan metropolitan Indonesia.</p>
+              </div>
+              <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#f26522]">Lihat Detail →</span>
+            </div>
+          </article>
+
+          <!-- Item 6 -->
+          <article class="gallery-card group bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer flex flex-col"
+            data-category="ekosistem"
+            data-title="KAI Wisata &amp; Warisan Heritage"
+            data-tag="Ekosistem KAI"
+            data-img="images/sub-kai-wisata.jpg"
+            data-desc="Melestarikan bangunan bersejarah seperti Lawang Sewu dan Museum Kereta Api Ambarawa sekaligus menghadirkan kereta wisata eksklusif dengan pengalaman perjalanan kelas premium.">
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+              <img src="images/sub-kai-wisata.jpg" alt="KAI Wisata dan Heritage" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-emerald-600/90 backdrop-blur-sm text-white text-[11px] font-bold">Ekosistem KAI</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-bold text-[#1b365d] group-hover:text-[#f26522] transition-colors">KAI Wisata &amp; Warisan Heritage</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 line-clamp-2">Perpaduan pelestarian sejarah perkeretaapian dan layanan kereta wisata modern.</p>
+              </div>
+              <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#f26522]">Lihat Detail →</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INTERACTIVE JOURNEY & ECO-IMPACT ESTIMATOR -->
+    <section id="estimator-rute" class="py-14 sm:py-20 bg-[#f8fafc] border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-gradient-to-br from-[#162744] via-[#1b365d] to-[#1d275e] rounded-3xl p-6 sm:p-10 lg:p-12 text-white shadow-2xl overflow-hidden relative">
+          <div class="absolute -right-20 -bottom-20 w-72 h-72 rounded-full bg-[#f26522]/20 blur-3xl pointer-events-none"></div>
+
+          <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+            <!-- Left Controls -->
+            <div class="lg:col-span-6 space-y-5">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-orange-300 block mb-2">INTERACTIVE MINI-TOOL</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Estimator Perjalanan &amp; Jejak Karbon KAI</h2>
+                <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+                  Simulasikan rute favorit di Pulau Jawa untuk melihat perkiraan durasi tempuh, estimasi biaya demonstrasi, serta penghematan emisi CO₂ dibandingkan naik mobil pribadi.
+                </p>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <label for="calc-route" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Pilih Rute Populer</label>
+                  <select id="calc-route" class="w-full px-4 py-3 rounded-xl bg-white text-slate-900 font-semibold text-sm focus:outline-none focus:ring-4 focus:ring-[#f26522]/40 cursor-pointer">
+                    <option value="bd-gmr">Bandung (BD) ↔ Jakarta Gambir (GMR) — KA Parahyangan</option>
+                    <option value="gmr-yk">Jakarta Gambir (GMR) ↔ Yogyakarta (YK) — KA Taksaka</option>
+                    <option value="bd-sgu">Bandung (BD) ↔ Surabaya Gubeng (SGU) — KA Argo Wilis</option>
+                    <option value="pse-ml">Jakarta Pasar Senen (PSE) ↔ Malang (ML) — KA Gajayana</option>
+                  </select>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="calc-class" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Kelas Kereta</label>
+                    <select id="calc-class" class="w-full px-4 py-3 rounded-xl bg-white text-slate-900 font-semibold text-sm focus:outline-none focus:ring-4 focus:ring-[#f26522]/40 cursor-pointer">
+                      <option value="ekonomi">Ekonomi New Generation</option>
+                      <option value="eksekutif" selected>Eksekutif</option>
+                      <option value="panoramic">Panoramic / Luxury</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="calc-passengers" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                      Jumlah Penumpang: <span id="passengers-label" class="text-orange-300 font-extrabold">2 Orang</span>
+                    </label>
+                    <input type="range" id="calc-passengers" min="1" max="6" value="2" class="w-full accent-[#f26522] mt-3 cursor-pointer">
+                    <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                      <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Dynamic Output Card -->
+            <div class="lg:col-span-6">
+              <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 space-y-5">
+                <div class="flex items-center justify-between border-b border-white/15 pb-4">
+                  <div>
+                    <span class="text-xs text-slate-300 block">Ringkasan Estimasi (Demo)</span>
+                    <h3 id="res-route-name" class="text-lg font-extrabold text-white mt-0.5">Bandung ↔ Jakarta Gambir</h3>
+                  </div>
+                  <span id="res-train-name" class="px-3 py-1 rounded-full bg-[#f26522] text-white text-xs font-bold">KA Parahyangan</span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                  <div class="bg-black/20 rounded-xl p-4">
+                    <span class="text-[11px] uppercase tracking-wider text-slate-300 block">Estimasi Durasi</span>
+                    <span id="res-duration" class="text-xl sm:text-2xl font-extrabold text-white mt-1 block">2 jam 55 mnt</span>
+                  </div>
+                  <div class="bg-black/20 rounded-xl p-4">
+                    <span class="text-[11px] uppercase tracking-wider text-slate-300 block">Jarak Rel</span>
+                    <span id="res-distance" class="text-xl sm:text-2xl font-extrabold text-white mt-1 block">167 km</span>
+                  </div>
+                </div>
+
+                <div class="bg-emerald-500/20 border border-emerald-400/30 rounded-xl p-4 flex items-center justify-between gap-3">
+                  <div>
+                    <span class="text-xs font-bold text-emerald-200 block">🌱 Hemat Emisi Karbon vs Mobil Pribadi</span>
+                    <span class="text-[11px] text-emerald-100/80">Perkiraan pengurangan CO₂ untuk seluruh penumpang</span>
+                  </div>
+                  <span id="res-co2" class="text-xl font-extrabold text-emerald-300 shrink-0">~45 kg CO₂</span>
+                </div>
+
+                <div class="pt-2 flex items-baseline justify-between">
+                  <span class="text-xs sm:text-sm text-slate-300 font-semibold">Perkiraan Total Tarif (Simulasi):</span>
+                  <span id="res-fare" class="text-2xl sm:text-3xl font-black text-orange-300">Rp 400.000</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EMBEDDED VIDEO & INTERACTIVE LOCATION MAP -->
+    <section id="peta-video" class="py-14 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#f26522] block mb-2">MULTIMEDIA &amp; LOKASI</span>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1b365d] tracking-tight">
+            Video Profil KAI &amp; Peta Lokasi Bandung
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-slate-500">
+            Menghubungkan lokasi Kantor Pusat PT Kereta Api Indonesia di Kota Bandung dengan Kampus Universitas Advent Indonesia (UNAI) di Bandung Barat.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+
+          <!-- Embedded YouTube Video Card -->
+          <div class="bg-slate-50 rounded-3xl border border-slate-200 overflow-hidden shadow-sm flex flex-col">
+            <div class="px-6 py-4 border-b border-slate-200 bg-white flex items-center justify-between">
+              <div>
+                <h3 class="font-bold text-[#1b365d] text-base">Video Profil PT Kereta Api Indonesia</h3>
+                <p class="text-xs text-slate-500">Sumber resmi kanal YouTube Kereta Api Kita</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-rose-100 text-rose-700 text-[11px] font-bold">YouTube</span>
+            </div>
+            <div class="aspect-video w-full bg-slate-950">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/3eo2xbqUmDY?rel=0"
+                title="Video Profil PT Kereta Api Indonesia"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="p-5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Saksikan perjalanan transformasi PT KAI dalam menghadirkan layanan mobilitas penumpang dan logistik yang aman, nyaman, serta berkelanjutan bagi Indonesia.
+            </div>
+          </div>
+
+          <!-- Interactive Switchable Google Map Card -->
+          <div class="bg-slate-50 rounded-3xl border border-slate-200 overflow-hidden shadow-sm flex flex-col">
+            <div class="px-6 py-4 border-b border-slate-200 bg-white flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="font-bold text-[#1b365d] text-base">Peta Lokasi Interaktif</h3>
+                <p id="map-subtitle" class="text-xs text-slate-500">Kantor Pusat PT KAI — Jl. Perintis Kemerdekaan No. 1, Bandung</p>
+              </div>
+              <div class="flex gap-1.5">
+                <button type="button" id="map-btn-kai" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-[#1b365d] text-white transition-colors cursor-pointer">
+                  Kantor KAI
+                </button>
+                <button type="button" id="map-btn-unai" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-200 text-slate-700 hover:bg-slate-300 transition-colors cursor-pointer">
+                  Kampus UNAI
+                </button>
+              </div>
+            </div>
+            <div class="aspect-video w-full bg-slate-200">
+              <iframe
+                id="location-map-iframe"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Peta Lokasi Kantor Pusat PT KAI Bandung"
+                src="https://maps.google.com/maps?q=PT%20Kereta%20Api%20Indonesia%20Kantor%20Pusat%20Bandung&t=&z=15&ie=UTF8&iwloc=&output=embed">
+              </iframe>
+            </div>
+            <div class="p-5 text-xs sm:text-sm text-slate-600 leading-relaxed flex items-center justify-between gap-3">
+              <span>Klik tombol <strong>Kantor KAI</strong> atau <strong>Kampus UNAI</strong> untuk berpindah lokasi peta secara langsung.</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- GALLERY DETAIL MODAL -->
+  <div id="gallery-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-slate-200">
+      <div class="relative aspect-[16/9] bg-slate-900">
+        <img id="modal-img" src="" alt="" class="w-full h-full object-cover">
+        <button id="modal-close-btn" type="button" aria-label="Tutup Detail" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/65 hover:bg-black/90 text-white flex items-center justify-center transition-colors cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <span id="modal-tag" class="absolute bottom-4 left-4 px-3 py-1 rounded-full bg-[#f26522] text-white text-xs font-bold shadow"></span>
+      </div>
+      <div class="p-6 sm:p-8">
+        <h3 id="modal-title" class="text-xl sm:text-2xl font-extrabold text-[#1b365d]"></h3>
+        <p id="modal-desc" class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed"></p>
+        <div class="mt-6 flex justify-end">
+          <button id="modal-ok-btn" type="button" class="px-5 py-2.5 rounded-xl bg-[#1b365d] hover:bg-[#162744] text-white text-sm font-bold transition-colors cursor-pointer">
+            Tutup
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OFFICIAL FOOTER -->
+  <footer class="bg-[#0f1f3d] text-slate-300 pt-14 pb-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-slate-800">
+        <div>
+          <a href="index.html" class="inline-block mb-4 focus:outline-2 focus:outline-[#f26522] rounded p-1">
+            <img src="images/logo-kai-white.svg" alt="Logo KAI Putih" class="h-10 w-auto">
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Proyek Website PT Kereta Api Indonesia (Persero) berbasis Tailwind CSS &amp; JavaScript untuk mata kuliah Web Development FTI UNAI.
+          </p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-4">Navigasi Proyek</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="index.html" class="hover:text-[#f26522] transition-colors">Home (Portal KAI)</a></li>
+            <li><a href="biodata.html" class="hover:text-[#f26522] transition-colors">Biodata Mahasiswa</a></li>
+            <li><a href="contact_us.html" class="hover:text-[#f26522] transition-colors">Contact Us (Registrasi)</a></li>
+            <li><a href="posts.html" class="hover:text-[#f26522] transition-colors">Posts (Fetch API)</a></li>
+            <li><a href="freepage.html" class="text-[#f26522] font-semibold">Free Page (Explore KAI)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-4">Tautan Akademik</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="https://fti.unai.edu" target="_blank" rel="noopener noreferrer" class="hover:text-[#f26522] transition-colors">FTI UNAI ↗</a></li>
+            <li><a href="https://unai.edu" target="_blank" rel="noopener noreferrer" class="hover:text-[#f26522] transition-colors">UNAI Website ↗</a></li>
+            <li><a href="https://www.kai.id" target="_blank" rel="noopener noreferrer" class="hover:text-[#f26522] transition-colors">Website Resmi PT KAI ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-4">Kontak KAI 121</h3>
+          <p class="text-sm text-slate-400">Contact Center: <span class="text-white font-semibold">121 / (021) 121</span></p>
+          <p class="text-sm text-slate-400 mt-1">WhatsApp: <span class="text-white font-semibold">0811-1211-1121</span></p>
+          <p class="text-sm text-slate-400 mt-1">Email: <span class="text-white font-semibold">cs@kai.id</span></p>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-3">
+        <p>© 2026 Proyek Web Development FTI UNAI • Tema PT Kereta Api Indonesia (Persero).</p>
+        <div class="flex items-center gap-4">
+          <a href="https://fti.unai.edu" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">FTI UNAI</a>
+          <span>•</span>
+          <a href="https://unai.edu" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">UNAI</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT: MOBILE MENU, GALLERY FILTER + MODAL, ROUTE ESTIMATOR, MAP SWITCHER -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Mobile Menu Toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => {
+          const isExpanded = mobileBtn.getAttribute('aria-expanded') === 'true';
+          mobileBtn.setAttribute('aria-expanded', !isExpanded);
+          mobileMenu.classList.toggle('hidden');
+          iconOpen.classList.toggle('hidden');
+          iconClose.classList.toggle('hidden');
+        });
+      }
+
+      // 2. Gallery Filter Buttons
+      const filterBtns = document.querySelectorAll('.gallery-filter-btn');
+      const galleryCards = document.querySelectorAll('.gallery-card');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+
+          filterBtns.forEach(b => {
+            b.classList.remove('bg-[#1b365d]', 'text-white', 'shadow-sm');
+            b.classList.add('bg-slate-100', 'text-slate-700');
+          });
+          btn.classList.add('bg-[#1b365d]', 'text-white', 'shadow-sm');
+          btn.classList.remove('bg-slate-100', 'text-slate-700');
+
+          galleryCards.forEach(card => {
+            const cat = card.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 3. Gallery Modal Detail
+      const modal = document.getElementById('gallery-modal');
+      const modalImg = document.getElementById('modal-img');
+      const modalTag = document.getElementById('modal-tag');
+      const modalTitle = document.getElementById('modal-title');
+      const modalDesc = document.getElementById('modal-desc');
+      const modalCloseBtn = document.getElementById('modal-close-btn');
+      const modalOkBtn = document.getElementById('modal-ok-btn');
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        document.body.classList.remove('overflow-hidden');
+      }
+
+      galleryCards.forEach(card => {
+        card.addEventListener('click', () => {
+          modalImg.src = card.getAttribute('data-img');
+          modalImg.alt = card.getAttribute('data-title');
+          modalTag.textContent = card.getAttribute('data-tag');
+          modalTitle.textContent = card.getAttribute('data-title');
+          modalDesc.textContent = card.getAttribute('data-desc');
+          modal.classList.remove('hidden');
+          document.body.classList.add('overflow-hidden');
+        });
+      });
+
+      [modalCloseBtn, modalOkBtn].forEach(el => {
+        if (el) el.addEventListener('click', closeModal);
+      });
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+      });
+
+      // 4. Interactive Route & Eco-Impact Estimator
+      const routeData = {
+        'bd-gmr': {
+          name: 'Bandung ↔ Jakarta Gambir',
+          train: 'KA Parahyangan',
+          duration: '2 jam 55 mnt',
+          distance: 167,
+          fares: { ekonomi: 150000, eksekutif: 200000, panoramic: 425000 }
+        },
+        'gmr-yk': {
+          name: 'Jakarta Gambir ↔ Yogyakarta',
+          train: 'KA Taksaka',
+          duration: '6 jam 15 mnt',
+          distance: 517,
+          fares: { ekonomi: 290000, eksekutif: 520000, panoramic: 1050000 }
+        },
+        'bd-sgu': {
+          name: 'Bandung ↔ Surabaya Gubeng',
+          train: 'KA Argo Wilis',
+          duration: '9 jam 45 mnt',
+          distance: 696,
+          fares: { ekonomi: 360000, eksekutif: 640000, panoramic: 1200000 }
+        },
+        'pse-ml': {
+          name: 'Jakarta ↔ Malang',
+          train: 'KA Gajayana',
+          duration: '12 jam 10 mnt',
+          distance: 890,
+          fares: { ekonomi: 340000, eksekutif: 720000, panoramic: 1350000 }
+        }
+      };
+
+      const routeSelect = document.getElementById('calc-route');
+      const classSelect = document.getElementById('calc-class');
+      const passengersRange = document.getElementById('calc-passengers');
+      const passengersLabel = document.getElementById('passengers-label');
+
+      const resRouteName = document.getElementById('res-route-name');
+      const resTrainName = document.getElementById('res-train-name');
+      const resDuration = document.getElementById('res-duration');
+      const resDistance = document.getElementById('res-distance');
+      const resCo2 = document.getElementById('res-co2');
+      const resFare = document.getElementById('res-fare');
+
+      function updateEstimator() {
+        const route = routeData[routeSelect.value];
+        const cls = classSelect.value;
+        const count = parseInt(passengersRange.value, 10);
+
+        passengersLabel.textContent = `${count} Orang`;
+        resRouteName.textContent = route.name;
+        resTrainName.textContent = route.train;
+        resDuration.textContent = route.duration;
+        resDistance.textContent = `${route.distance} km`;
+
+        // Approx ~0.135 kg CO2 saved per passenger-km vs solo petrol car
+        const co2Saved = Math.round(route.distance * 0.135 * count);
+        resCo2.textContent = `~${co2Saved} kg CO₂`;
+
+        const totalFare = route.fares[cls] * count;
+        resFare.textContent = new Intl.NumberFormat('id-ID', {
+          style: 'currency',
+          currency: 'IDR',
+          maximumFractionDigits: 0
+        }).format(totalFare);
+      }
+
+      [routeSelect, classSelect, passengersRange].forEach(el => {
+        el.addEventListener('input', updateEstimator);
+        el.addEventListener('change', updateEstimator);
+      });
+      updateEstimator();
+
+      // 5. Switchable Location Map (PT KAI HQ vs UNAI Campus)
+      const mapIframe = document.getElementById('location-map-iframe');
+      const mapSubtitle = document.getElementById('map-subtitle');
+      const btnKai = document.getElementById('map-btn-kai');
+      const btnUnai = document.getElementById('map-btn-unai');
+
+      btnKai.addEventListener('click', () => {
+        mapIframe.src = 'https://maps.google.com/maps?q=PT%20Kereta%20Api%20Indonesia%20Kantor%20Pusat%20Bandung&t=&z=15&ie=UTF8&iwloc=&output=embed';
+        mapIframe.title = 'Peta Lokasi Kantor Pusat PT KAI Bandung';
+        mapSubtitle.textContent = 'Kantor Pusat PT KAI — Jl. Perintis Kemerdekaan No. 1, Bandung';
+        btnKai.className = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-[#1b365d] text-white transition-colors cursor-pointer';
+        btnUnai.className = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-200 text-slate-700 hover:bg-slate-300 transition-colors cursor-pointer';
+      });
+
+      btnUnai.addEventListener('click', () => {
+        mapIframe.src = 'https://maps.google.com/maps?q=Universitas%20Advent%20Indonesia%20Parongpong%20Bandung%20Barat&t=&z=15&ie=UTF8&iwloc=&output=embed';
+        mapIframe.title = 'Peta Lokasi Kampus Universitas Advent Indonesia (UNAI)';
+        mapSubtitle.textContent = 'Kampus UNAI — Jl. Kolonel Masturi No. 288, Parongpong, Bandung Barat';
+        btnUnai.className = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-[#1b365d] text-white transition-colors cursor-pointer';
+        btnKai.className = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-200 text-slate-700 hover:bg-slate-300 transition-colors cursor-pointer';
+      });
+    });
+  </script>
+</body>
+</html>
