@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://deawidya.site/sitemap.xml
+Sitemap: https://www.deawidya.site/sitemap.xml
